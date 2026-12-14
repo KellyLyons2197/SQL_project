@@ -1,0 +1,652 @@
+client_id,first_name,last_name,email,phone,neighborhood_id,interest_type,max_budget,added_date
+C12345,Sebastian,Long,sebastian.long@gmail.com,(718) 555-0150,90154,Buy,"$2,100,000.00",10/31/2017
+C12346,William,Flores,williamflores@yahoo.com,(646) 555-0113,90161,Rent,"$8,400",1/6/2017
+C12347,Charles,Harris,charris@yahoo.com,(212) 555-0144,90151,Buy,"$2,075,000.00",5/22/2017
+C12348,Anthony,Roberts,anthonyr@nycmail.com,(929) 555-0143,90144,Sell,"$890,000.00",6/18/2015
+C12349,Violet,Lewis,violet.lewis@nycmail.com,(917) 555-0181,90154,Buy,"$995,000.00",4/21/2014
+C12350,Madison,Washington,madison_washington@outlook.com,(929) 555-0134,90123,Sell,"$7,500",11/16/2013
+C12351,Sofia,Alexander,sofiaa@aol.com,(347) 555-0134,90164,Sell,"$8,350",11/16/2018
+C12352,Everett,Fernandez,efernandez@icloud.com,(718) 555-0131,90162,Sell,"$945,000.00",6/23/2016
+C12353,Jacob,Ross,jacob_ross@nycmail.com,(917) 555-0123,90138,Rent,"$5,800",6/6/2018
+C12354,Jade,Foster,jade_foster@icloud.com,(917) 555-0176,90136,Sell,"$4,450",10/20/2014
+C12355,Jonathan,Phillips,jphillips@gmail.com,(646) 555-0192,90154,Buy,"$4,150",4/18/2018
+C12356,James,Chavez,james_chavez@aol.com,(718) 555-0182,90129,Buy,"$4,400",1/15/2020
+C12357,Sophia,Tucker,sophia_tucker@aol.com,(646) 555-0151,90162,Rent,"$965,000.00",6/25/2020
+C12358,Logan,Harrison,loganharrison@hotmail.com,(347) 555-0167,90127,Buy,"$1,575,000.00",1/17/2018
+C12359,Aurora,Herrera,aherrera@nycmail.com,(917) 555-0189,90130,Buy,"$2,030,000.00",1/18/2020
+C12360,Isaac,Mitchell,isaac_mitchell@hotmail.com,(929) 555-0124,90161,Sell,"$4,350",6/28/2018
+C12361,Nevaeh,Hamilton,nhamilton@yahoo.com,(929) 555-0123,90165,Buy,"$3,685,000.00",6/17/2013
+C12362,Brielle,Turner,brielleturner@icloud.com,(347) 555-0197,90142,For Rent,"$1,365,000.00",4/22/2018
+C12363,William,Owens,williamo@hotmail.com,(917) 555-0129,90129,Sell,"$2,995,000.00",11/28/2014
+C12364,Leilani,Mills,lmills@outlook.com,(646) 555-0135,90128,Sell,"$7,300",4/24/2018
+C12365,Riley,Young,riley.young@gmail.com,(646) 555-0181,90155,Sell,"$7,200",11/5/2011
+C12366,Everett,Simmons,everett_simmons@yahoo.com,(718) 555-0161,90152,Buy,"$2,095,000.00",8/10/2020
+C12367,Delilah,Sanders,delilah_sanders@proton.me,(332) 555-0161,90154,Sell,"$3,200",11/29/2015
+C12368,Jayden,Campbell,jayden.campbell@yahoo.com,(929) 555-0187,90164,Sell,"$3,400",1/25/2013
+C12369,Ruby,Flores,ruby.flores@outlook.com,(917) 555-0110,90142,Rent,"$6,200",1/26/2018
+C12370,Jade,Jackson,jadejackson@yahoo.com,(347) 555-0179,90145,Buy,"$5,300",12/17/2017
+C12371,Lillian,Young,lillianyoung@nycmail.com,(332) 555-0175,90138,Buy,"$5,450",8/11/2012
+C12372,Noah,Sanchez,noah_sanchez@hotmail.com,(929) 555-0112,90141,Sell,"$3,300",11/1/2013
+C12373,John,Murphy,johnmurphy@icloud.com,(646) 555-0122,90136,Sell,"$3,450",1/27/2016
+C12374,Jonathan,Long,jonathanl@yahoo.com,(929) 555-0176,90159,For Rent,"$5,300",1/28/2018
+C12375,Aubrey,Foster,aubrey_foster@hotmail.com,(332) 555-0158,90135,For Rent,"$4,600",12/5/2012
+C12376,Lillian,Hernandez,lillian.hernandez@icloud.com,(929) 555-0175,90143,Sell,"$2,805,000.00",1/21/2014
+C12377,Joseph,Stephens,josephstephens@nycmail.com,(646) 555-0134,90148,Buy,"$4,300",4/25/2018
+C12378,Leo,Gonzales,leogonzales@yahoo.com,(347) 555-0195,90165,Sell,"$8,000",10/19/2019
+C12379,Caleb,Reyes,calebr@hotmail.com,(718) 555-0134,90138,Rent,"$5,650",2/1/2015
+C12380,Sofia,Foster,sofiaf@aol.com,(718) 555-0194,90127,Buy,"$6,450",12/3/2014
+C12381,Logan,Ward,lward@hotmail.com,(929) 555-0173,90133,Buy,"$4,300",7/27/2016
+C12382,Aaron,Foster,aaronf@gmail.com,(917) 555-0173,90162,Sell,"$2,390,000.00",8/14/2020
+C12383,Elizabeth,Marshall,elizabeth.marshall@outlook.com,(347) 555-0155,90165,Sell,"$6,850",6/3/2016
+C12384,Kinsley,Hayes,kinsley_hayes@yahoo.com,(917) 555-0185,90132,For Rent,"$5,250",6/7/2017
+C12385,Ryan,Fernandez,ryan.fernandez@outlook.com,(917) 555-0184,90162,Buy,"$7,150",12/7/2019
+C12386,Brielle,Mason,brielle_mason@gmail.com,(917) 555-0114,90162,Sell,"$4,750",12/8/2011
+C12387,Ezra,Murray,ezra_murray@gmail.com,(718) 555-0106,90160,Buy,"$2,010,000.00",8/17/2017
+C12388,Lucas,Mitchell,lucasmitchell@proton.me,(718) 555-0197,90136,Buy,"$5,800",4/30/2022
+C12389,Angel,Henderson,angel.henderson@icloud.com,(917) 555-0156,90141,Rent,"$3,800",5/1/2018
+C12390,Cora,Mcdonald,cora_mcdonald@yahoo.com,(332) 555-0130,90127,For Rent,"$6,700",12/9/2015
+C12391,Jack,Warren,jackwarren@hotmail.com,(212) 555-0128,90148,Buy,"$6,150",11/20/2020
+C12392,Aaron,Davis,aaron.davis@aol.com,(646) 555-0163,90160,For Rent,"$2,315,000.00",11/27/2016
+C12393,Abigail,Snyder,asnyder@hotmail.com,(718) 555-0170,90146,Buy,"$5,700",6/7/2016
+C12394,Brooks,Salazar,brookssalazar@nycmail.com,(929) 555-0117,90152,Buy,"$6,450",7/14/2018
+C12395,Maverick,Wilson,maverick.wilson@hotmail.com,(917) 555-0164,90129,Rent,"$3,095,000.00",9/3/2018
+C12396,Eli,Powell,epowell@gmail.com,(347) 555-0174,90165,For Rent,"$4,700",12/10/2025
+C12397,Madeline,Nguyen,madeline_nguyen@outlook.com,(917) 555-0170,90129,Rent,"$5,700",9/25/2016
+C12398,Zoey,Johnson,zoeyj@nycmail.com,(646) 555-0189,90161,Buy,"$4,800",10/29/2017
+C12399,Michael,Porter,michaelporter@nycmail.com,(212) 555-0140,90164,Buy,"$7,850",2/15/2017
+C12400,Mia,Brown,mia_brown@nycmail.com,(332) 555-0183,90141,Rent,"$6,950",2/8/2019
+C12401,Gabriel,Murray,gabrielmurray@aol.com,(347) 555-0142,90143,Buy,"$1,050,000.00",10/10/2014
+C12402,Jaxon,Mason,jaxon.mason@aol.com,(212) 555-0192,90137,Sell,"$9,400",7/17/2021
+C12403,Daniel,Robinson,danielrobinson@nycmail.com,(212) 555-0160,90163,For Rent,"$3,860,000.00",8/10/2012
+C12404,Isaac,Cruz,icruz@proton.me,(212) 555-0142,90141,Buy,"$5,200",8/24/2011
+C12405,Sofia,Martin,sofiam@nycmail.com,(332) 555-0162,90154,Sell,"$2,250,000.00",3/16/2014
+C12406,Aaron,Fisher,aaronf642@gmail.com,(929) 555-0111,90144,Sell,"$6,700",10/23/2017
+C12407,Lillian,Moore,lillian_moore@yahoo.com,(212) 555-0156,90142,Buy,"$2,495,000.00",12/16/2017
+C12408,Jeremiah,Romero,jeremiahromero@hotmail.com,(332) 555-0107,90141,Sell,"$810,000.00",2/11/2021
+C12409,Audrey,Barnes,abarnes@proton.me,(347) 555-0152,90136,For Rent,"$3,900",7/13/2019
+C12410,Chloe,Reyes,chloer@outlook.com,(332) 555-0148,90165,Buy,"$3,450",4/22/2014
+C12411,Maya,Stewart,mayas@icloud.com,(646) 555-0159,90155,Sell,"$6,350",1/5/2015
+C12412,Miles,Wood,mwood@aol.com,(332) 555-0159,90133,Sell,"$2,650",12/15/2012
+C12413,Grayson,Ellis,gellis@outlook.com,(347) 555-0138,90128,For Rent,"$9,950",7/16/2011
+C12414,Isla,Long,isla_long@hotmail.com,(212) 555-0130,90162,For Rent,"$4,700",7/5/2017
+C12415,Gianna,Richardson,gianna_richardson@proton.me,(917) 555-0102,90124,Sell,"$11,250",12/20/2021
+C12416,Adeline,Reynolds,adeline_reynolds@hotmail.com,(332) 555-0195,90125,Rent,"$8,800",6/22/2015
+C12417,Wyatt,Thomas,wyatt.thomas@aol.com,(332) 555-0129,90143,Rent,"$3,350,000.00",7/15/2019
+C12418,Cora,Garcia,corag@proton.me,(917) 555-0186,90128,Buy,"$4,150",10/25/2014
+C12419,Anthony,Baker,anthonybaker@yahoo.com,(212) 555-0174,90123,Sell,"$2,310,000.00",8/27/2019
+C12420,Chloe,Henderson,chenderson@outlook.com,(929) 555-0153,90130,For Rent,"$4,650",5/8/2022
+C12421,Alice,Patel,alicepatel@icloud.com,(917) 555-0167,90126,Buy,"$6,050",6/15/2016
+C12422,Aaron,Ortiz,aarono@hotmail.com,(332) 555-0137,90157,Sell,"$1,325,000.00",7/19/2014
+C12423,Thomas,Alvarez,talvarez@yahoo.com,(332) 555-0128,90142,Sell,"$3,400",8/28/2012
+C12424,Xavier,Powell,xavier_powell@proton.me,(917) 555-0168,90139,Rent,"$5,200",2/16/2019
+C12425,Aurora,Ryan,aurora.ryan@aol.com,(917) 555-0174,90125,Sell,"$7,600",12/21/2017
+C12426,Joshua,Evans,joshua_evans@proton.me,(212) 555-0179,90164,Buy,"$4,350",5/9/2020
+C12427,Alexander,Rogers,alexanderr@proton.me,(212) 555-0181,90139,Sell,"$1,250,000.00",6/18/2023
+C12428,Nova,Hernandez,nova_hernandez@hotmail.com,(212) 555-0104,90133,Buy,"$3,700",3/26/2015
+C12429,James,Russell,jrussell@aol.com,(347) 555-0117,90133,Sell,"$4,350",7/22/2021
+C12430,Naomi,Kelly,naomi_kelly@aol.com,(929) 555-0169,90146,Buy,"$10,050",12/23/2012
+C12431,Madelyn,Price,madelyn_price@outlook.com,(917) 555-0104,90154,For Rent,"$2,335,000.00",6/23/2019
+C12432,Isla,Wells,iwells@icloud.com,(332) 555-0146,90142,Buy,"$10,050",2/28/2014
+C12433,Camila,Castro,camila.castro@proton.me,(917) 555-0107,90125,Buy,"$10,700",12/15/2015
+C12434,Lily,Clark,lily_clark@hotmail.com,(212) 555-0184,90136,Sell,"$3,750",9/2/2018
+C12435,Eva,Holmes,evaholmes@gmail.com,(646) 555-0172,90164,Buy,"$4,850",12/24/2014
+C12436,Naomi,Thompson,naomithompson@yahoo.com,(347) 555-0127,90145,Sell,"$2,040,000.00",12/25/2017
+C12437,Lily,Stevens,lilystevens@proton.me,(347) 555-0100,90165,Sell,"$2,805,000.00",12/26/2018
+C12438,Autumn,Alexander,aalexander@outlook.com,(332) 555-0122,90162,For Rent,"$2,000,000.00",7/23/2016
+C12439,Aaliyah,Herrera,aaliyah.herrera@gmail.com,(347) 555-0141,90151,Sell,"$5,000",12/8/2014
+C12440,Angel,Bailey,angel.bailey@outlook.com,(718) 555-0167,90132,Buy,"$3,800",10/28/2021
+C12441,Aiden,Shaw,aiden.shaw@yahoo.com,(347) 555-0175,90142,For Rent,"$7,900",7/26/2021
+C12442,Ezra,Hunter,ezra.hunter@aol.com,(212) 555-0193,90151,Buy,"$9,950",7/14/2019
+C12443,Madison,Freeman,madisonf@hotmail.com,(212) 555-0161,90164,Sell,"$10,350",2/21/2023
+C12444,Anthony,Silva,anthony_silva@nycmail.com,(718) 555-0109,90139,For Rent,"$1,870,000.00",1/5/2018
+C12445,Leilani,Stephens,leilani.stephens@proton.me,(917) 555-0179,90139,Sell,"$3,350",7/1/2019
+C12446,Austin,Wallace,austinw@proton.me,(917) 555-0158,90129,Buy,"$6,450",7/28/2025
+C12447,Ezra,Martin,ezram@nycmail.com,(929) 555-0198,90127,Sell,"$7,250",9/7/2012
+C12448,Lydia,Fisher,lydiaf@icloud.com,(718) 555-0143,90141,Buy,"$9,100",7/4/2020
+C12449,Santiago,Cox,santiago_cox@nycmail.com,(718) 555-0140,90132,Buy,"$3,550",8/15/2014
+C12450,Lydia,Nelson,lnelson@proton.me,(718) 555-0108,90165,Sell,"$2,440,000.00",12/29/2015
+C12451,Colton,Boyd,colton.boyd@yahoo.com,(929) 555-0147,90161,Sell,"$3,600",2/24/2018
+C12452,Eli,Moreno,elimoreno@gmail.com,(212) 555-0152,90160,Buy,"$6,200",7/17/2022
+C12453,Aurora,Black,ablack@nycmail.com,(917) 555-0145,90148,Sell,"$2,555,000.00",6/3/2016
+C12454,Madison,Rogers,madison.rogers@icloud.com,(332) 555-0113,90124,Buy,"$5,700",11/5/2011
+C12455,Carson,Ryan,cryan@proton.me,(646) 555-0154,90159,Sell,"$4,550",9/11/2017
+C12456,Hailey,Woods,haileyw@gmail.com,(212) 555-0123,90132,Buy,"$6,900",3/16/2014
+C12457,Ella,Simpson,esimpson@hotmail.com,(646) 555-0118,90159,Buy,"$1,535,000.00",12/30/2017
+C12458,Mia,Mendoza,miam@nycmail.com,(212) 555-0111,90162,Buy,"$7,550",7/7/2012
+C12459,Emily,Garza,emilyg@icloud.com,(646) 555-0147,90133,Buy,"$5,550",4/5/2015
+C12460,Joseph,Taylor,jtaylor@proton.me,(212) 555-0106,90129,Sell,"$2,080,000.00",12/17/2019
+C12461,John,James,johnjames@outlook.com,(212) 555-0134,90151,Buy,"$825,000.00",1/2/2020
+C12462,Jonathan,Gutierrez,jonathan_gutierrez@nycmail.com,(917) 555-0127,90137,Buy,"$5,450",11/15/2013
+C12463,Peyton,Gray,peytong@yahoo.com,(929) 555-0186,90144,Sell,"$3,650",11/8/2015
+C12464,Mason,Shaw,masons@aol.com,(646) 555-0150,90160,Rent,"$4,750",5/21/2018
+C12465,Cameron,Taylor,cameront@gmail.com,(646) 555-0198,90162,Buy,"$4,700",1/3/2020
+C12466,Skylar,Martinez,skylarmartinez@hotmail.com,(718) 555-0195,90164,Sell,"$3,750",11/19/2011
+C12467,Peyton,Evans,peyton_evans@outlook.com,(646) 555-0164,90162,For Rent,"$6,000",7/9/2019
+C12468,Gabriella,Howard,gabriellah@proton.me,(212) 555-0155,90151,For Rent,"$8,750",4/6/2015
+C12469,Sarah,Kim,sarah.kim@aol.com,(347) 555-0154,90162,For Rent,"$3,130,000.00",12/9/2015
+C12470,Hudson,Kim,hudsonk@nycmail.com,(212) 555-0151,90143,Buy,"$1,690,000.00",1/6/2017
+C12471,Piper,Cruz,piper.cruz@proton.me,(718) 555-0188,90128,Sell,"$10,000",5/22/2017
+C12472,Emma,Tucker,etucker@yahoo.com,(718) 555-0175,90130,For Rent,"$3,650",2/28/2022
+C12473,Avery,Butler,avery_butler@yahoo.com,(917) 555-0128,90162,Buy,"$4,750",3/1/2018
+C12474,Cora,Soto,csoto@outlook.com,(347) 555-0165,90144,Sell,"$6,700",9/14/2019
+C12475,Isla,Gray,islagray@proton.me,(929) 555-0118,90161,Buy,"$10,200",9/18/2020
+C12476,Aubrey,Sanders,aubreysanders@yahoo.com,(347) 555-0119,90142,Buy,"$4,150",3/3/2014
+C12477,Sebastian,Gonzales,sebastian.gonzales@outlook.com,(718) 555-0196,90132,Buy,"$2,255,000.00",3/4/2022
+C12478,Maverick,Wright,maverickw@aol.com,(929) 555-0181,90165,Sell,"$3,235,000.00",8/6/2018
+C12479,Axel,Castillo,axelc@proton.me,(646) 555-0156,90141,Buy,"$2,250,000.00",6/12/2018
+C12480,Aria,Mason,aria.mason@aol.com,(917) 555-0175,90152,Sell,"$4,700",12/17/2017
+C12481,Jeremiah,Murray,jeremiah.murray@proton.me,(718) 555-0104,90132,Rent,"$4,750",11/16/2013
+C12482,Olivia,Gonzalez,olivia.gonzalez@proton.me,(332) 555-0111,90155,For Rent,"$915,000.00",9/19/2015
+C12483,Ezra,Morris,ezram483@nycmail.com,(929) 555-0105,90123,For Rent,"$10,150",7/14/2014
+C12484,Ian,Miller,ian_miller@icloud.com,(646) 555-0107,90165,For Rent,"$5,650",5/31/2015
+C12485,Matthew,Henderson,matthew_henderson@yahoo.com,(929) 555-0110,90126,Rent,"$3,015,000.00",10/20/2014
+C12486,Carson,Bailey,carsonb@outlook.com,(347) 555-0178,90133,Sell,"$7,250",11/17/2014
+C12487,Levi,Black,leviblack@proton.me,(718) 555-0199,90123,Rent,"$4,600",1/15/2014
+C12488,Lucy,Porter,lporter@gmail.com,(212) 555-0171,90162,Sell,"$2,310,000.00",1/5/2015
+C12489,Carson,Peterson,carson_peterson@hotmail.com,(347) 555-0184,90125,Sell,"$8,650",3/9/2017
+C12490,Adeline,Barnes,adelinebarnes@proton.me,(929) 555-0150,90138,Sell,"$6,850",1/15/2020
+C12491,Riley,Scott,rileyscott@yahoo.com,(332) 555-0142,90124,Sell,"$5,100",1/18/2020
+C12492,Christian,Sullivan,christiansullivan@yahoo.com,(917) 555-0139,90152,Sell,"$5,350",3/9/2020
+C12493,John,Ferguson,johnferguson@icloud.com,(646) 555-0128,90145,Sell,"$7,750",1/19/2018
+C12494,Austin,Henry,austinhenry@outlook.com,(212) 555-0164,90139,Sell,"$8,550",5/13/2015
+C12495,Sarah,Simpson,sarahs@gmail.com,(347) 555-0116,90159,Buy,"$3,205,000.00",3/10/2016
+C12496,Liam,Nguyen,liamn@nycmail.com,(347) 555-0121,90138,Sell,"$4,100",3/7/2019
+C12497,Kayden,Evans,kayden_evans@gmail.com,(347) 555-0136,90157,Buy,"$7,050",9/28/2016
+C12498,Joshua,Baker,joshua_baker@icloud.com,(332) 555-0160,90162,For Rent,"$4,750",8/12/2014
+C12499,Greyson,Perez,greysonperez@proton.me,(718) 555-0159,90125,Buy,"$2,085,000.00",6/7/2017
+C12500,Elijah,Kim,ekim@nycmail.com,(646) 555-0125,90133,Buy,"$5,350",11/6/2021
+C12501,Sebastian,Tran,sebastiant@outlook.com,(718) 555-0147,90160,Buy,"$835,000.00",8/10/2020
+C12502,Eli,Nichols,elin@yahoo.com,(212) 555-0136,90138,Buy,"$1,935,000.00",11/9/2016
+C12503,Isaiah,Guzman,isaiah.guzman@outlook.com,(646) 555-0155,90131,Buy,"$9,300",1/27/2016
+C12504,Lincoln,Castillo,lincoln.castillo@icloud.com,(212) 555-0153,90139,Buy,"$3,250,000.00",6/18/2016
+C12505,Alexander,Dunn,alexander.dunn@nycmail.com,(212) 555-0147,90128,Buy,"$4,350",7/24/2022
+C12506,Lincoln,Garza,lincolngarza@gmail.com,(929) 555-0183,90136,Buy,"$3,600",8/11/2012
+C12507,Eva,Meyer,emeyer@outlook.com,(332) 555-0190,90151,Sell,"$4,600",9/25/2016
+C12508,Abigail,Mendez,abigail_mendez@aol.com,(212) 555-0132,90158,Sell,"$9,300",10/19/2019
+C12509,Jacob,Wilson,jacobwilson@outlook.com,(212) 555-0199,90155,Buy,"$7,450",2/1/2015
+C12510,Allison,Roberts,aroberts@icloud.com,(718) 555-0181,90136,Sell,"$3,150",7/30/2017
+C12511,Michael,Murray,michaelm@aol.com,(718) 555-0176,90138,Sell,"$8,450",3/14/2019
+C12512,Dominic,Fisher,dominicf@gmail.com,(917) 555-0154,90139,Sell,"$6,300",9/29/2015
+C12513,Scarlett,Adams,scarlett.adams@proton.me,(929) 555-0185,90128,Buy,"$5,300",2/2/2016
+C12514,Owen,Anderson,owen.anderson@proton.me,(347) 555-0164,90128,Buy,"$6,000",2/3/2025
+C12515,Sadie,Henry,sadieh@gmail.com,(929) 555-0149,90143,Sell,"$5,650",6/16/2021
+C12516,Brooks,Young,byoung@hotmail.com,(646) 555-0193,90166,Buy,"$1,545,000.00",3/15/2018
+C12517,David,Perez,david.perez@proton.me,(917) 555-0182,90143,Buy,"$4,950",8/1/2012
+C12518,Ezra,Holmes,ezraholmes@aol.com,(646) 555-0117,90159,Buy,"$1,840,000.00",8/2/2022
+C12519,Nicholas,Mills,nicholas.mills@aol.com,(332) 555-0125,90126,Buy,"$4,200",6/15/2016
+C12520,Silas,Guzman,silas.guzman@proton.me,(332) 555-0169,90132,Sell,"$1,935,000.00",3/17/2019
+C12521,Jonathan,Ellis,jonathan_ellis@hotmail.com,(332) 555-0199,90124,Sell,"$6,800",8/6/2013
+C12522,Lily,Watson,lily.watson@proton.me,(718) 555-0151,90164,Buy,"$8,100",8/17/2017
+C12523,Austin,Woods,austin_woods@nycmail.com,(929) 555-0163,90152,Rent,"$4,100",3/19/2018
+C12524,Riley,Meyer,rmeyer@hotmail.com,(347) 555-0123,90137,Rent,"$2,575,000.00",3/20/2019
+C12525,Andrew,Lewis,andrewl@hotmail.com,(929) 555-0137,90130,Sell,"$3,450",2/8/2019
+C12526,Colton,Henry,chenry@aol.com,(929) 555-0156,90153,Sell,"$5,400",9/30/2015
+C12527,Christian,Reed,creed@aol.com,(917) 555-0178,90123,For Rent,"$8,850",8/9/2025
+C12528,Kennedy,Fisher,kennedy_fisher@hotmail.com,(212) 555-0109,90138,Sell,"$8,000",7/13/2014
+C12529,Quinn,Graham,quinn_graham@proton.me,(646) 555-0103,90162,Sell,"$7,650",8/10/2018
+C12530,Ruby,Nichols,rubynichols@aol.com,(332) 555-0182,90146,Buy,"$3,350",8/20/2014
+C12531,Mila,Ellis,mellis@proton.me,(929) 555-0157,90145,Sell,"$6,250",3/23/2019
+C12532,Zoe,Campbell,zcampbell@proton.me,(646) 555-0167,90132,Buy,"$3,450",3/25/2018
+C12533,Violet,Cole,vcole@nycmail.com,(212) 555-0103,90154,Sell,"$4,550",10/1/2017
+C12534,Mason,Dunn,masondunn@aol.com,(212) 555-0133,90161,Buy,"$9,450",3/28/2016
+C12535,Caleb,Olson,colson@aol.com,(929) 555-0162,90165,Sell,"$6,550",10/2/2011
+C12536,Elijah,Salazar,elijahsalazar@yahoo.com,(646) 555-0191,90139,Buy,"$3,400",10/4/2011
+C12537,Jace,Crawford,jace_crawford@yahoo.com,(917) 555-0190,90159,Buy,"$3,835,000.00",12/8/2014
+C12538,Piper,Jenkins,piper.jenkins@hotmail.com,(929) 555-0190,90162,Sell,"$3,080,000.00",9/20/2015
+C12539,Nova,Watson,novawatson@proton.me,(212) 555-0146,90149,Sell,"$3,750",8/24/2011
+C12540,Jace,Snyder,jaces@proton.me,(646) 555-0178,90136,Sell,"$10,850",3/26/2015
+C12541,Jayden,Allen,jayden.allen@yahoo.com,(929) 555-0161,90145,Buy,"$11,800",10/23/2017
+C12542,Noah,Bailey,noahb@nycmail.com,(212) 555-0116,90151,Sell,"$2,950,000.00",11/13/2016
+C12543,Gianna,Evans,gevans@yahoo.com,(917) 555-0116,90123,Buy,"$7,050",12/31/2015
+C12544,Harper,Collins,harperc@outlook.com,(347) 555-0107,90162,Rent,"$1,055,000.00",1/21/2015
+C12545,Nova,Brown,nova.brown@outlook.com,(929) 555-0128,90162,Buy,"$4,000",3/13/2015
+C12546,Michael,Moore,mmoore@hotmail.com,(929) 555-0170,90164,For Rent,"$1,310,000.00",8/16/2012
+C12547,James,Collins,jcollins@outlook.com,(929) 555-0121,90162,Sell,"$6,550",10/8/2016
+C12548,Nathan,Diaz,nathand@outlook.com,(347) 555-0143,90150,Buy,"$6,650",2/2/2016
+C12549,Gianna,Baker,giannab@gmail.com,(212) 555-0182,90127,Sell,"$735,000.00",7/7/2012
+C12550,Jaxson,Myers,jaxsonm@hotmail.com,(718) 555-0179,90142,Buy,"$2,720,000.00",2/16/2019
+C12551,Hannah,Kelley,hannah.kelley@aol.com,(929) 555-0138,90129,Sell,"$2,015,000.00",11/19/2011
+C12552,Lillian,Gomez,lillian_gomez@icloud.com,(212) 555-0188,90132,Sell,"$2,435,000.00",10/28/2021
+C12553,Allison,Gonzalez,allison.gonzalez@outlook.com,(646) 555-0143,90141,Buy,"$5,700",4/1/2018
+C12554,Leo,Green,leog@outlook.com,(929) 555-0144,90141,Buy,"$7,350",1/28/2013
+C12555,Austin,Owens,austin_owens@outlook.com,(646) 555-0112,90152,Sell,"$1,935,000.00",10/12/2017
+C12556,Eleanor,Bailey,eleanor.bailey@hotmail.com,(332) 555-0120,90126,Sell,"$3,140,000.00",6/23/2019
+C12557,Everleigh,White,ewhite@proton.me,(347) 555-0159,90161,Sell,"$3,950",4/3/2015
+C12558,Parker,Silva,parker_silva@hotmail.com,(718) 555-0164,90129,Rent,"$3,550",8/28/2012
+C12559,Connor,Rose,connor_rose@icloud.com,(929) 555-0160,90123,Sell,"$4,950",9/3/2020
+C12560,Emilia,Cole,ecole@gmail.com,(917) 555-0193,90132,Sell,"$1,720,000.00",12/15/2015
+C12561,Connor,Dunn,cdunn@nycmail.com,(347) 555-0171,90156,Rent,"$5,250",10/15/2021
+C12562,Savannah,Cox,savannahcox@proton.me,(347) 555-0157,90124,Rent,"$3,400",6/30/2019
+C12563,Asher,Ward,asherw@hotmail.com,(347) 555-0115,90128,Sell,"$2,240,000.00",11/13/2012
+C12564,Logan,Mills,loganmills@yahoo.com,(917) 555-0171,90160,Rent,"$8,050",8/21/2018
+C12565,Elizabeth,Tucker,etucker@outlook.com,(347) 555-0105,90155,Sell,"$5,850",8/22/2022
+C12566,Caroline,Roberts,caroline.roberts@gmail.com,(718) 555-0166,90154,Sell,"$4,850",10/17/2018
+C12567,Miles,Martin,miles_martin@outlook.com,(917) 555-0120,90159,Buy,"$5,900",8/31/2015
+C12568,Jonathan,Hunter,jonathan_hunter@hotmail.com,(347) 555-0168,90139,Sell,"$5,850",8/31/2017
+C12569,Landon,Fernandez,landon_fernandez@hotmail.com,(347) 555-0139,90132,Buy,"$2,750",10/21/2016
+C12570,Gabriella,Miller,gabriella.miller@aol.com,(332) 555-0174,90148,Rent,"$6,850",10/22/2011
+C12571,Evelyn,Freeman,evelynf@icloud.com,(929) 555-0192,90132,Sell,"$2,125,000.00",9/3/2020
+C12572,Jackson,Roberts,jacksonr@nycmail.com,(212) 555-0173,90142,Sell,"$7,050",4/6/2015
+C12573,Harper,Wagner,harper.wagner@icloud.com,(646) 555-0152,90160,For Rent,"$4,750",9/4/2021
+C12574,Madelyn,Daniels,madelyndaniels@nycmail.com,(929) 555-0107,90144,Buy,"$6,550",11/8/2015
+C12575,Aubrey,Torres,aubreytorres@icloud.com,(646) 555-0158,90143,Buy,"$11,600",10/29/2019
+C12576,Emily,Mendez,emilym@proton.me,(332) 555-0192,90142,Sell,"$7,000",10/25/2011
+C12577,Zoe,Myers,zmyers@aol.com,(646) 555-0138,90164,Buy,"$4,400",2/22/2025
+C12578,Asher,Olson,aolson@icloud.com,(718) 555-0144,90142,Sell,"$1,865,000.00",3/7/2024
+C12579,Asher,Rogers,asherr@hotmail.com,(347) 555-0148,90155,Sell,"$6,300",1/5/2018
+C12580,Cora,Wells,cora_wells@proton.me,(917) 555-0105,90140,Buy,"$2,870,000.00",7/8/2017
+C12581,Ruby,Smith,rsmith@yahoo.com,(917) 555-0195,90131,Rent,"$5,450",2/25/2020
+C12582,Madison,Daniels,madison_daniels@icloud.com,(347) 555-0189,90138,Buy,"$6,050",9/7/2012
+C12583,Jonathan,Carter,jcarter@outlook.com,(646) 555-0131,90161,Buy,"$7,550",7/11/2024
+C12584,Luke,Sanchez,luke.sanchez@icloud.com,(718) 555-0142,90165,Buy,"$3,200",6/9/2019
+C12585,Lillian,Diaz,lillian_diaz@yahoo.com,(347) 555-0120,90127,Buy,"$1,075,000.00",7/9/2019
+C12586,Alice,Hamilton,alice_hamilton@aol.com,(917) 555-0141,90152,Buy,"$4,200",4/5/2015
+C12587,Zoe,Palmer,zpalmer@gmail.com,(347) 555-0129,90159,Sell,"$955,000.00",7/27/2017
+C12588,Ethan,Harrison,ethanh@gmail.com,(212) 555-0150,90128,Sell,"$1,155,000.00",2/15/2022
+C12589,Valentina,Adams,valentina_adams@outlook.com,(212) 555-0138,90132,Sell,"$3,785,000.00",7/14/2014
+C12590,Brooks,Gutierrez,brooksg@yahoo.com,(718) 555-0117,90164,Buy,"$1,495,000.00",9/11/2017
+C12591,Jackson,Taylor,jacksont@aol.com,(929) 555-0158,90159,Sell,"$8,200",11/22/2017
+C12592,Henry,Jordan,hjordan@outlook.com,(917) 555-0172,90141,Sell,"$4,900",6/12/2025
+C12593,Emery,Ramirez,emeryramirez@outlook.com,(718) 555-0154,90162,Sell,"$6,750",7/16/2021
+C12594,Oliver,Munoz,oliverm@proton.me,(718) 555-0141,90160,Rent,"$6,950",2/28/2022
+C12595,Logan,Vasquez,loganvasquez@gmail.com,(332) 555-0134,90129,Rent,"$4,350",9/13/2022
+C12596,Hannah,Alvarez,halvarez@hotmail.com,(917) 555-0183,90152,Rent,"$6,300",9/15/2022
+C12597,David,Jimenez,djimenez@icloud.com,(718) 555-0187,90132,For Rent,"$3,700",7/17/2022
+C12598,Savannah,Wright,savannahw@hotmail.com,(917) 555-0147,90125,Sell,"$2,285,000.00",11/9/2016
+C12599,Allison,Clark,allisonc@icloud.com,(929) 555-0177,90161,Buy,"$3,800",10/30/2014
+C12600,Ariana,Wells,awells@nycmail.com,(332) 555-0168,90136,Rent,"$3,410,000.00",3/1/2018
+C12601,Leo,Rodriguez,leorodriguez@icloud.com,(332) 555-0110,90152,Sell,"$2,160,000.00",9/11/2021
+C12602,Madelyn,Chavez,madelync@aol.com,(347) 555-0114,90164,Sell,"$5,000",7/19/2022
+C12603,Harper,Nelson,harper.nelson@icloud.com,(917) 555-0166,90132,Sell,"$3,900",7/20/2024
+C12604,Chloe,Stephens,chloe_stephens@yahoo.com,(718) 555-0111,90147,Sell,"$2,540,000.00",12/11/2016
+C12605,Aaron,Torres,aaront@aol.com,(347) 555-0153,90162,Sell,"$1,775,000.00",9/16/2023
+C12606,Liam,Fernandez,liam_fernandez@gmail.com,(917) 555-0192,90162,Buy,"$7,000",9/17/2021
+C12607,Bella,Daniels,bella.daniels@nycmail.com,(646) 555-0174,90144,Sell,"$2,450",3/3/2014
+C12608,Ezra,Warren,ezra.warren@gmail.com,(718) 555-0123,90124,Sell,"$7,200",3/4/2022
+C12609,Sophie,Martin,sophiemartin@nycmail.com,(718) 555-0148,90136,Sell,"$9,100",7/22/2024
+C12610,Addison,Patel,addison_patel@yahoo.com,(212) 555-0122,90143,For Rent,"$2,360,000.00",9/18/2020
+C12611,Jonathan,Wallace,jonathanw@nycmail.com,(646) 555-0100,90159,Buy,"$7,450",3/5/2021
+C12612,Xavier,Thompson,xavier.thompson@hotmail.com,(718) 555-0168,90155,Buy,"$7,350",3/5/2028
+C12613,Allison,Patel,allison_patel@icloud.com,(917) 555-0124,90146,Sell,"$4,950",7/28/2023
+C12614,Joseph,Washington,joseph.washington@gmail.com,(332) 555-0102,90161,For Rent,"$1,695,000.00",3/7/2017
+C12615,Asher,Rivera,asherrivera@icloud.com,(332) 555-0106,90146,Sell,"$6,450",3/7/2024
+C12616,Lucy,Rivera,lucyrivera@gmail.com,(646) 555-0196,90162,Sell,"$4,350",3/9/2017
+C12617,Aurora,Ortiz,aurora.ortiz@outlook.com,(332) 555-0193,90152,For Rent,"$4,650",9/19/2015
+C12618,Harper,Allen,harpera@proton.me,(332) 555-0141,90133,Buy,"$7,850",6/18/2016
+C12619,Madeline,Simpson,madelinesimpson@hotmail.com,(347) 555-0128,90143,Sell,"$4,060,000.00",11/15/2019
+C12620,Emery,Aguilar,emery_aguilar@hotmail.com,(347) 555-0194,90141,Rent,"$6,200",9/25/2020
+C12621,Harper,Payne,harperpayne@nycmail.com,(929) 555-0148,90161,Buy,"$3,150",8/3/2022
+C12622,Andrew,Tucker,andrewt@proton.me,(917) 555-0148,90151,Buy,"$1,665,000.00",1/15/2014
+C12623,Alexander,Wells,alexanderwells@aol.com,(718) 555-0153,90152,Sell,"$4,300",9/20/2015
+C12624,Henry,Gray,henryg@outlook.com,(212) 555-0157,90138,Rent,"$4,450",3/10/2016
+C12625,Lydia,James,ljames@yahoo.com,(718) 555-0186,90161,Sell,"$8,400",7/24/2022
+C12626,Jameson,Campbell,jamesonc@gmail.com,(718) 555-0126,90142,Buy,"$1,180,000.00",7/25/2022
+C12627,Ian,Burns,iburns@hotmail.com,(646) 555-0194,90149,For Rent,"$660,000.00",3/11/2020
+C12628,Dominic,Davis,dominic.davis@aol.com,(929) 555-0126,90141,Buy,"$2,470,000.00",12/17/2016
+C12629,Aria,Alexander,aria_alexander@icloud.com,(347) 555-0183,90158,Rent,"$7,850",5/13/2015
+C12630,Alexander,Bryant,abryant@hotmail.com,(332) 555-0140,90155,Sell,"$5,900",3/13/2023
+C12631,Carson,Brooks,carsonbrooks@proton.me,(347) 555-0192,90125,Sell,"$3,150",7/30/2017
+C12632,Daniel,Gomez,daniel_gomez@hotmail.com,(718) 555-0172,90127,For Rent,"$4,850",9/28/2016
+C12633,Luke,Salazar,lukesalazar@aol.com,(917) 555-0132,90144,Buy,"$9,900",1/13/2025
+C12634,Michael,Price,michael_price@aol.com,(917) 555-0121,90143,Sell,"$7,500",3/13/2016
+C12635,Wesley,Dunn,wesleydunn@aol.com,(347) 555-0104,90161,Sell,"$9,100",3/14/2019
+C12636,Michael,Turner,michael.turner@gmail.com,(332) 555-0180,90154,Sell,"$1,675,000.00",7/31/2017
+C12637,Hannah,Anderson,hannahanderson@yahoo.com,(347) 555-0158,90162,Buy,"$610,000.00",11/10/2026
+C12638,Luca,Morris,lmorris@gmail.com,(347) 555-0161,90129,For Rent,"$6,950",3/15/2018
+C12639,Mila,Cruz,mila_cruz@gmail.com,(212) 555-0102,90151,Buy,"$6,150",8/1/2012
+C12640,Jose,Stevens,joses@hotmail.com,(929) 555-0155,90161,Sell,"$4,600",8/2/2022
+C12641,Anthony,Murray,anthonymurray@yahoo.com,(646) 555-0124,90130,Buy,"$1,960,000.00",1/17/2018
+C12642,Madeline,Harrison,madelineh@hotmail.com,(718) 555-0110,90132,Sell,"$1,345,000.00",8/5/2026
+C12643,Wesley,Silva,wsilva@nycmail.com,(917) 555-0187,90162,Sell,"$4,400",8/6/2013
+C12644,Isabella,Jones,isabella.jones@gmail.com,(347) 555-0160,90148,Sell,"$5,100",1/21/2015
+C12645,Daniel,Wagner,daniel.wagner@gmail.com,(332) 555-0155,90136,Buy,"$935,000.00",8/7/2025
+C12646,Delilah,Howard,dhoward@yahoo.com,(646) 555-0127,90128,Sell,"$3,455,000.00",3/17/2019
+C12647,Lydia,Phillips,lydiap@aol.com,(929) 555-0135,90129,Sell,"$9,600",9/29/2015
+C12648,Eva,Nelson,evan@gmail.com,(212) 555-0126,90153,Sell,"$8,600",8/9/2025
+C12649,Josephine,Morris,josephinem@outlook.com,(347) 555-0130,90123,For Rent,"$2,525,000.00",5/3/2017
+C12650,Naomi,Aguilar,naomia@nycmail.com,(332) 555-0188,90124,Sell,"$2,005,000.00",8/15/2024
+C12651,Everly,Hughes,everly.hughes@proton.me,(332) 555-0109,90128,Sell,"$5,450",3/18/2018
+C12652,Julian,Daniels,jdaniels@nycmail.com,(332) 555-0157,90123,For Rent,"$1,475,000.00",8/10/2018
+C12653,Andrew,Soto,andrew_soto@icloud.com,(929) 555-0174,90144,Sell,"$9,900",8/20/2014
+C12654,Lincoln,Nelson,lincoln_nelson@yahoo.com,(212) 555-0110,90143,Rent,"$1,410,000.00",8/13/2018
+C12655,Isla,Davis,idavis@outlook.com,(917) 555-0113,90151,Buy,"$7,950",3/19/2018
+C12656,Aaliyah,Marshall,aaliyah.marshall@gmail.com,(718) 555-0157,90130,Buy,"$1,755,000.00",8/14/2026
+C12657,Owen,Stone,owens@nycmail.com,(347) 555-0111,90162,Rent,"$3,550",3/20/2019
+C12658,Josiah,Stewart,josiahs@proton.me,(718) 555-0149,90163,Buy,"$635,000.00",7/13/2014
+C12659,Sophie,Snyder,sophie.snyder@icloud.com,(718) 555-0121,90162,Buy,"$4,000",3/23/2019
+C12660,Naomi,Reynolds,naomireynolds@hotmail.com,(212) 555-0121,90145,Buy,"$5,800",8/22/2022
+C12661,Gianna,Burns,gianna_burns@hotmail.com,(917) 555-0131,90140,Sell,"$5,700",9/30/2015
+C12662,Emma,Hernandez,emma_hernandez@icloud.com,(718) 555-0183,90129,Sell,"$3,850",8/16/2012
+C12663,Angel,Wright,angelw@outlook.com,(929) 555-0125,90136,Buy,"$6,500",3/25/2018
+C12664,Kai,Long,kai_long@proton.me,(917) 555-0137,90123,Rent,"$5,200",8/18/2019
+C12665,Jackson,Tucker,jackson_tucker@icloud.com,(332) 555-0150,90144,Rent,"$4,600",8/19/2019
+C12666,Ethan,Johnson,ejohnson@yahoo.com,(347) 555-0103,90154,Sell,"$1,205,000.00",3/28/2016
+C12667,Austin,Wright,austin_wright@icloud.com,(929) 555-0108,90129,Sell,"$4,650",3/30/2023
+C12668,Lily,Hicks,lily_hicks@aol.com,(347) 555-0151,90129,Buy,"$4,700",10/1/2017
+C12669,Nevaeh,Guzman,nevaehg@nycmail.com,(347) 555-0181,90162,Sell,"$8,000",4/1/2018
+C12670,Eleanor,Watson,eleanor.watson@yahoo.com,(929) 555-0178,90129,Sell,"$2,345,000.00",10/2/2011
+C12671,Adrian,Reed,adrian.reed@nycmail.com,(212) 555-0101,90134,Sell,"$1,490,000.00",10/4/2011
+C12672,Michael,Henderson,michael.henderson@hotmail.com,(646) 555-0157,90151,Sell,"$7,600",11/13/2016
+C12673,Anthony,Martinez,amartinez@nycmail.com,(929) 555-0164,90129,Rent,"$7,050",9/3/2020
+C12674,Maya,Moore,mayamoore@proton.me,(917) 555-0153,90161,Sell,"$1,850,000.00",8/21/2018
+C12675,Addison,Kim,addison.kim@yahoo.com,(332) 555-0126,90129,Sell,"$2,585,000.00",4/3/2015
+C12676,Aria,Marshall,ariam@aol.com,(929) 555-0189,90128,Sell,"$3,600",4/4/2021
+C12677,Kennedy,Patterson,kennedy_patterson@proton.me,(929) 555-0114,90136,Sell,"$3,150",11/13/2012
+C12678,Everett,Smith,everett.smith@proton.me,(646) 555-0166,90139,Buy,"$7,050",10/5/2022
+C12679,Paisley,Sanchez,paisleysanchez@outlook.com,(718) 555-0129,90123,Sell,"$5,400",1/25/2013
+C12680,Sarah,Cook,sarah_cook@outlook.com,(718) 555-0103,90129,Sell,"$6,900",8/24/2023
+C12681,Noah,Vasquez,noahv@icloud.com,(212) 555-0190,90162,Buy,"$5,400",8/25/2026
+C12682,Piper,Wells,piperwells@icloud.com,(332) 555-0108,90158,Buy,"$7,250",10/8/2016
+C12683,Josiah,Lee,josiahl@yahoo.com,(718) 555-0178,90142,Buy,"$1,995,000.00",2/4/2020
+C12684,Sofia,Nichols,sofia_nichols@yahoo.com,(347) 555-0122,90130,Buy,"$8,550",11/26/2026
+C12685,Theodore,Smith,tsmith@yahoo.com,(646) 555-0139,90143,Buy,"$1,445,000.00",10/11/2019
+C12686,Ezra,Medina,ezra.medina@outlook.com,(347) 555-0149,90143,Buy,"$3,850",8/26/2016
+C12687,Avery,Snyder,avery_snyder@outlook.com,(929) 555-0122,90140,Buy,"$6,050",2/5/2018
+C12688,Emily,Anderson,emilya@outlook.com,(917) 555-0157,90159,Buy,"$3,850",4/6/2024
+C12689,Joseph,Ferguson,josephf@gmail.com,(646) 555-0149,90162,Sell,"$3,690,000.00",12/12/2026
+C12690,Leah,Carter,leahc@aol.com,(212) 555-0172,90151,Rent,"$5,750",10/12/2017
+C12691,Christopher,Rogers,christopher.rogers@icloud.com,(646) 555-0199,90142,Sell,"$4,550",8/27/2020
+C12692,Silas,Hill,silas_hill@aol.com,(347) 555-0196,90146,Sell,"$3,700",4/9/2026
+C12693,Lily,Brown,lily.brown@aol.com,(212) 555-0194,90128,Buy,"$11,100",4/10/2026
+C12694,Ryan,Bailey,ryanbailey@hotmail.com,(917) 555-0144,90138,Buy,"$750,000.00",1/28/2013
+C12695,Julian,Mcdonald,julian.mcdonald@aol.com,(347) 555-0188,90126,Buy,"$1,025,000.00",10/14/2026
+C12696,Ezra,Powell,epowell@nycmail.com,(646) 555-0126,90124,Sell,"$3,850",10/15/2021
+C12697,Nevaeh,Wallace,nevaeh.wallace@proton.me,(646) 555-0141,90161,Sell,"$6,450",10/16/2020
+C12698,Greyson,Taylor,gtaylor@hotmail.com,(347) 555-0186,90163,Buy,"$10,100",11/14/2013
+C12699,Hudson,Edwards,hudson.edwards@outlook.com,(212) 555-0135,90131,Sell,"$2,795,000.00",8/30/2025
+C12700,Henry,Gibson,henrygibson@outlook.com,(332) 555-0131,90138,Rent,"$7,300",12/5/2013
+C12701,Logan,Carter,logan_carter@aol.com,(332) 555-0198,90159,For Rent,"$6,700",10/17/2018
+C12702,Charles,Medina,charles.medina@nycmail.com,(917) 555-0108,90164,Sell,"$4,550",2/12/2019
+C12703,Lucas,Hughes,lucash@nycmail.com,(332) 555-0136,90162,Sell,"$5,400",8/31/2017
+C12704,Olivia,Allen,oallen@outlook.com,(212) 555-0112,90126,Sell,"$5,750",10/21/2016
+C12705,Elena,Reyes,elena_reyes@gmail.com,(718) 555-0158,90125,Sell,"$8,700",10/22/2011
+C12706,Owen,Black,owen.black@nycmail.com,(646) 555-0183,90155,Buy,"$7,100",9/3/2021
+C12707,Everly,Munoz,emunoz@outlook.com,(212) 555-0183,90144,Rent,"$3,205,000.00",4/12/2020
+C12708,John,Stephens,jstephens@hotmail.com,(929) 555-0139,90164,Sell,"$6,950",10/24/2023
+C12709,Easton,Olson,eastonolson@nycmail.com,(212) 555-0127,90132,For Rent,"$2,495,000.00",6/4/2013
+C12710,Brooks,Burns,brooks_burns@yahoo.com,(332) 555-0115,90123,Sell,"$4,300",2/24/2018
+C12711,Santiago,Lewis,santiago_lewis@outlook.com,(917) 555-0138,90148,For Rent,"$4,300",10/25/2011
+C12712,Leilani,Hunter,leilanihunter@nycmail.com,(646) 555-0182,90143,Rent,"$2,670,000.00",4/14/2022
+C12713,Emma,King,emmaking@yahoo.com,(929) 555-0127,90154,Buy,"$2,600",3/9/2020
+C12714,Ethan,Tran,ethantran@nycmail.com,(646) 555-0111,90128,Buy,"$5,450",4/19/2025
+C12715,Samuel,Hunt,samuel.hunt@outlook.com,(332) 555-0117,90143,Sell,"$2,140,000.00",7/15/2019
+C12716,Everett,Crawford,everettcrawford@hotmail.com,(347) 555-0176,90161,Buy,"$4,400",10/2/2026
+C12717,Amelia,Mendez,ameliam@hotmail.com,(332) 555-0184,90165,Sell,"$2,450,000.00",4/15/2021
+C12718,Nolan,Dunn,ndunn@icloud.com,(347) 555-0109,90151,Sell,"$5,900",3/29/2022
+C12719,Adam,Boyd,adamb@gmail.com,(332) 555-0172,90162,Buy,"$3,555,000.00",4/5/2023
+C12720,Piper,Hernandez,piper_hernandez@proton.me,(718) 555-0198,90143,Sell,"$4,050",11/23/2016
+C12721,Samuel,Bell,samuel.bell@gmail.com,(646) 555-0105,90132,Buy,"$2,700",9/12/2026
+C12722,Santiago,Dixon,santiago.dixon@nycmail.com,(347) 555-0198,90128,Sell,"$6,650",12/1/2026
+C12723,Scarlett,Tucker,scarlett_tucker@nycmail.com,(347) 555-0126,90162,Sell,"$935,000.00",4/17/2020
+C12724,Isabella,Fernandez,isabellafernandez@proton.me,(929) 555-0182,90141,Buy,"$6,700",12/2/2026
+C12725,Natalie,Williams,natalie.williams@hotmail.com,(212) 555-0131,90164,Buy,"$2,585,000.00",12/13/2026
+C12726,Audrey,Ross,audrey.ross@nycmail.com,(212) 555-0139,90126,Buy,"$6,550",1/1/2027
+C12727,Isabella,Anderson,isabellaanderson@yahoo.com,(212) 555-0120,90159,For Rent,"$3,850",10/30/2014
+C12728,Kinsley,Roberts,kinsley_roberts@proton.me,(929) 555-0133,90125,Sell,"$7,950",11/22/2017
+C12729,Grayson,Munoz,graysonmunoz@proton.me,(212) 555-0198,90127,Sell,"$7,900",1/5/2021
+C12730,Zoe,Guzman,zoe.guzman@proton.me,(929) 555-0109,90142,Sell,"$1,355,000.00",6/18/2015
+C12731,Sofia,Ford,sofia_ford@aol.com,(646) 555-0132,90144,Sell,"$3,250",4/11/2020
+C12732,Ivy,Salazar,ivy.salazar@yahoo.com,(718) 555-0146,90164,Sell,"$5,850",12/19/2015
+C12733,Leilani,Castillo,leilani_castillo@outlook.com,(212) 555-0170,90162,Sell,"$10,250",6/21/2020
+C12734,Savannah,Allen,savannah_allen@icloud.com,(929) 555-0140,90162,For Rent,"$5,300",6/23/2016
+C12735,Joseph,Herrera,jherrera@yahoo.com,(929) 555-0106,90146,Sell,"$3,750",11/23/2016
+C12736,Hannah,Romero,hannahromero@icloud.com,(718) 555-0136,90159,Buy,"$4,000,000.00",11/24/2021
+C12737,Chloe,Roberts,croberts@proton.me,(917) 555-0125,90164,Buy,"$5,550",4/10/2026
+C12738,Matthew,Brown,mbrown@hotmail.com,(646) 555-0169,90123,Buy,"$1,295,000.00",4/6/2021
+C12739,Anna,Lee,alee@gmail.com,(332) 555-0194,90141,Sell,"$515,000.00",6/25/2020
+C12740,William,Harris,wharris@yahoo.com,(718) 555-0162,90143,Sell,"$10,850",6/26/2021
+C12741,Matthew,Burns,matthew.burns@outlook.com,(718) 555-0189,90130,Sell,"$965,000.00",6/27/2020
+C12742,Nathan,Holmes,nholmes@aol.com,(212) 555-0175,90144,Rent,"$940,000.00",6/28/2018
+C12743,Landon,Meyer,landonm@gmail.com,(646) 555-0137,90136,Buy,"$10,350",6/17/2013
+C12744,Zoe,Murphy,zmurphy@proton.me,(917) 555-0140,90139,Sell,"$1,630,000.00",4/12/2020
+C12745,Isla,Bennett,isla_bennett@hotmail.com,(212) 555-0119,90140,Sell,"$9,900",11/25/2018
+C12746,John,King,john.king@outlook.com,(212) 555-0168,90145,For Rent,"$4,750",4/15/2021
+C12747,Emily,James,ejames@icloud.com,(332) 555-0187,90153,Buy,"$5,600",6/29/2018
+C12748,Skylar,Peterson,speterson@gmail.com,(929) 555-0131,90131,Sell,"$8,700",6/22/2024
+C12749,Benjamin,Castro,bcastro@nycmail.com,(917) 555-0122,90138,Buy,"$7,050",11/27/2024
+C12750,Connor,Mitchell,connor.mitchell@nycmail.com,(347) 555-0131,90126,Buy,"$2,045,000.00",4/14/2022
+C12751,Jayden,Stone,jayden.stone@aol.com,(646) 555-0116,90133,Buy,"$8,050",6/30/2025
+C12752,Riley,Richardson,rileyrichardson@nycmail.com,(917) 555-0109,90144,Sell,"$6,700",11/28/2014
+C12753,Angel,Dixon,angel.dixon@yahoo.com,(332) 555-0116,90133,Buy,"$6,800",11/29/2015
+C12754,Adrian,Jordan,adrian.jordan@proton.me,(718) 555-0163,90164,Sell,"$9,900",10/31/2017
+C12755,Isaiah,Smith,isaiah.smith@nycmail.com,(646) 555-0123,90154,Buy,"$1,150,000.00",11/30/2018
+C12756,Gabriel,Jordan,gjordan@hotmail.com,(718) 555-0152,90164,Sell,"$3,900",8/27/2020
+C12757,Violet,Martinez,violetm@aol.com,(646) 555-0153,90148,Sell,"$4,600",12/3/2019
+C12758,Charlotte,Freeman,charlottefreeman@icloud.com,(718) 555-0191,90156,Sell,"$8,100",12/4/2023
+C12759,Zoey,Cruz,zcruz@aol.com,(917) 555-0149,90149,Sell,"$5,700",4/17/2020
+C12760,Colton,Simmons,csimmons@outlook.com,(347) 555-0145,90144,Buy,"$6,450",7/1/2023
+C12761,Brooklyn,Vasquez,brooklynv@icloud.com,(929) 555-0130,90140,Buy,"$985,000.00",4/18/2018
+C12762,Lillian,Collins,lcollins@gmail.com,(646) 555-0130,90143,Buy,"$3,660,000.00",12/3/2014
+C12763,Michael,Chen,michaelc@proton.me,(347) 555-0118,90158,For Rent,"$2,475,000.00",7/27/2016
+C12764,Lillian,Castillo,lillianc@icloud.com,(718) 555-0169,90142,For Rent,"$2,895,000.00",8/30/2025
+C12765,Ivy,Gonzalez,igonzalez@outlook.com,(646) 555-0177,90161,Sell,"$3,550",4/19/2025
+C12766,Carson,Schmidt,carsonschmidt@gmail.com,(347) 555-0125,90153,Sell,"$2,300",7/3/2022
+C12767,Colton,Gardner,coltongardner@proton.me,(646) 555-0175,90152,Sell,"$3,450,000.00",12/5/2012
+C12768,Cora,Fernandez,corafernandez@yahoo.com,(929) 555-0184,90127,For Rent,"$3,125,000.00",1/21/2014
+C12769,Nathan,Perry,nathan_perry@yahoo.com,(929) 555-0171,90130,Buy,"$4,800",4/21/2014
+C12770,Sophia,Rodriguez,sophiar@proton.me,(646) 555-0148,90126,Sell,"$6,400",4/22/2018
+C12771,Avery,Hunter,ahunter@hotmail.com,(347) 555-0113,90126,Sell,"$7,450",4/23/2020
+C12772,Everly,Hamilton,everly_hamilton@outlook.com,(929) 555-0142,90132,Sell,"$3,450",12/7/2019
+C12773,Matthew,Perry,matthew_perry@gmail.com,(929) 555-0100,90144,For Rent,"$4,450",7/4/2023
+C12774,Adam,Roberts,adam.roberts@nycmail.com,(917) 555-0169,90149,Buy,"$5,350",11/27/2016
+C12775,Ezra,Kelley,ezra_kelley@yahoo.com,(646) 555-0120,90124,Buy,"$2,805,000.00",7/7/2019
+C12776,Benjamin,Butler,benjamin_butler@yahoo.com,(212) 555-0143,90136,Rent,"$760,000.00",7/14/2018
+C12777,Emily,Sullivan,emilysullivan@nycmail.com,(718) 555-0190,90138,Buy,"$3,400",11/1/2013
+C12778,Peyton,Long,peyton.long@nycmail.com,(718) 555-0120,90142,Sell,"$1,135,000.00",12/8/2011
+C12779,Axel,Richardson,axel.richardson@yahoo.com,(347) 555-0170,90161,Buy,"$10,600",12/10/2025
+C12780,Claire,Diaz,claire_diaz@outlook.com,(212) 555-0137,90159,Buy,"$2,450",12/11/2016
+C12781,Andrew,Simpson,andrews@aol.com,(718) 555-0114,90129,Buy,"$2,900",11/14/2013
+C12782,Axel,Hawkins,ahawkins@nycmail.com,(917) 555-0111,90143,Rent,"$9,150",4/24/2018
+C12783,Silas,Herrera,silash@nycmail.com,(718) 555-0105,90127,Sell,"$9,050",7/10/2017
+C12784,Natalia,Patterson,npatterson@aol.com,(332) 555-0189,90147,Sell,"$4,300",7/17/2021
+C12785,Avery,Salazar,avery.salazar@yahoo.com,(332) 555-0149,90142,Sell,"$2,885,000.00",8/10/2012
+C12786,Cameron,Hall,cameronh@nycmail.com,(718) 555-0173,90160,Sell,"$2,440,000.00",4/25/2018
+C12787,Parker,Ferguson,parkerferguson@aol.com,(332) 555-0191,90166,Buy,"$5,200",4/26/2021
+C12788,Asher,Edwards,asher.edwards@outlook.com,(646) 555-0121,90142,Buy,"$7,700",10/25/2014
+C12789,Stella,Sanders,stellasanders@icloud.com,(646) 555-0180,90151,Rent,"$5,350",12/12/2024
+C12790,Lucas,Henderson,lucashenderson@hotmail.com,(212) 555-0149,90158,Rent,"$7,450",9/6/2021
+C12791,Axel,Stone,axels@nycmail.com,(332) 555-0101,90141,Buy,"$8,700",7/13/2019
+C12792,Liam,Gonzales,liamg@nycmail.com,(212) 555-0113,90148,Sell,"$3,900",12/16/2017
+C12793,Leonardo,Kelly,leonardok@yahoo.com,(917) 555-0152,90139,Buy,"$3,160,000.00",11/2/2018
+C12794,Austin,Mendoza,amendoza@nycmail.com,(718) 555-0118,90142,Sell,"$2,090,000.00",12/15/2012
+C12795,Carter,Vasquez,carterv@nycmail.com,(917) 555-0188,90165,Buy,"$9,100",7/16/2011
+C12796,Audrey,Cooper,audreycooper@gmail.com,(917) 555-0135,90146,Buy,"$3,465,000.00",4/27/2023
+C12797,Caroline,Rogers,caroline_rogers@yahoo.com,(718) 555-0177,90150,For Rent,"$1,265,000.00",12/17/2016
+C12798,Michael,Garza,michael.garza@icloud.com,(347) 555-0147,90141,Sell,"$9,450",4/28/2021
+C12799,Nathan,Flores,nathan.flores@outlook.com,(332) 555-0167,90149,Sell,"$7,300",12/5/2013
+C12800,Andrew,Wagner,andreww@gmail.com,(646) 555-0104,90139,Sell,"$8,900",4/30/2022
+C12801,Jack,Munoz,jack_munoz@gmail.com,(347) 555-0150,90133,For Rent,"$2,500,000.00",7/18/2024
+C12802,Josiah,Brooks,josiah.brooks@gmail.com,(718) 555-0122,90152,Sell,"$5,750",5/1/2018
+C12803,Carson,Wright,carson_wright@proton.me,(332) 555-0173,90152,Sell,"$8,500",5/15/2021
+C12804,Natalie,Cooper,nataliecooper@icloud.com,(718) 555-0165,90158,Buy,"$7,050",7/19/2014
+C12805,Savannah,Snyder,savannah.snyder@gmail.com,(646) 555-0176,90165,Sell,"$3,800",6/2/2019
+C12806,Joshua,Rose,joshua.rose@icloud.com,(917) 555-0191,90152,Sell,"$8,150",7/20/2021
+C12807,Madelyn,Palmer,mpalmer@nycmail.com,(718) 555-0132,90129,Buy,"$3,080,000.00",4/22/2014
+C12808,Maverick,Rose,maverickrose@aol.com,(212) 555-0165,90146,Buy,"$5,950",5/2/2023
+C12809,Piper,Aguilar,paguilar@hotmail.com,(212) 555-0176,90165,Sell,"$3,650",7/21/2026
+C12810,Scarlett,Fernandez,scarlett_fernandez@proton.me,(917) 555-0133,90150,Sell,"$2,555,000.00",12/20/2021
+C12811,Asher,Wagner,asher_wagner@nycmail.com,(332) 555-0124,90144,For Rent,"$3,050",7/22/2021
+C12812,Delilah,Burns,dburns@icloud.com,(718) 555-0185,90139,Buy,"$2,285,000.00",12/21/2017
+C12813,Aaron,Mitchell,amitchell@hotmail.com,(917) 555-0112,90129,Sell,"$3,030,000.00",5/3/2019
+C12814,Ellie,Garcia,ellie_garcia@outlook.com,(646) 555-0187,90154,Sell,"$2,570,000.00",5/4/2022
+C12815,Jose,Long,jlong@yahoo.com,(332) 555-0139,90143,Buy,"$4,300",7/5/2017
+C12816,Josiah,Moreno,josiah_moreno@proton.me,(718) 555-0115,90158,Rent,"$6,350",2/15/2017
+C12817,Savannah,Gonzalez,savannah_gonzalez@gmail.com,(718) 555-0124,90129,Buy,"$2,125,000.00",4/6/2018
+C12818,Samantha,Barnes,samanthab@yahoo.com,(646) 555-0140,90129,Sell,"$1,605,000.00",12/23/2012
+C12819,Liam,Clark,liamclark@yahoo.com,(917) 555-0126,90138,Buy,"$6,700",12/24/2014
+C12820,Paisley,Romero,paisleyromero@outlook.com,(929) 555-0154,90164,Rent,"$7,750",7/23/2016
+C12821,Jaxon,Brown,jaxon_brown@nycmail.com,(917) 555-0101,90124,Sell,"$1,605,000.00",7/24/2020
+C12822,Grayson,Robertson,grobertson@icloud.com,(646) 555-0188,90142,Sell,"$2,500",7/25/2024
+C12823,Santiago,Black,sblack@hotmail.com,(646) 555-0108,90160,Buy,"$5,150",7/26/2021
+C12824,Adam,Martinez,adam.martinez@hotmail.com,(718) 555-0145,90162,Sell,"$1,785,000.00",8/7/2024
+C12825,Silas,Porter,silasporter@outlook.com,(718) 555-0102,90159,Rent,"$3,445,000.00",9/3/2021
+C12826,Eliana,Hamilton,elianahamilton@icloud.com,(929) 555-0102,90133,Buy,"$1,060,000.00",6/22/2015
+C12827,Roman,Kelly,romank@outlook.com,(332) 555-0104,90159,Rent,"$7,300",11/3/2017
+C12828,Easton,Tucker,easton_tucker@hotmail.com,(347) 555-0106,90151,Sell,"$2,240,000.00",7/28/2025
+C12829,Easton,Stone,easton.stone@gmail.com,(917) 555-0160,90123,Sell,"$3,700",12/25/2017
+C12830,Leo,Garcia,leogarcia@icloud.com,(929) 555-0166,90143,Buy,"$2,260,000.00",12/26/2018
+C12831,Natalia,Powell,npowell@outlook.com,(718) 555-0125,90139,For Rent,"$9,200",8/15/2014
+C12832,Sadie,Hernandez,sadieh@icloud.com,(646) 555-0145,90156,Buy,"$2,990,000.00",12/27/2015
+C12833,Grace,Reynolds,grace_reynolds@hotmail.com,(212) 555-0185,90151,Buy,"$6,100",8/2/2021
+C12834,Luna,Simpson,luna.simpson@yahoo.com,(332) 555-0165,90162,Sell,"$2,380,000.00",5/8/2022
+C12835,Christopher,Spencer,christopher.spencer@yahoo.com,(718) 555-0137,90164,Buy,"$2,305,000.00",5/25/2019
+C12836,Jaxson,Warren,jwarren@aol.com,(332) 555-0105,90139,Buy,"$8,200",11/4/2022
+C12837,Elena,Dixon,edixon@proton.me,(212) 555-0197,90159,Sell,"$1,445,000.00",5/9/2020
+C12838,Logan,Reynolds,logan.reynolds@gmail.com,(646) 555-0142,90154,Rent,"$2,365,000.00",3/7/2019
+C12839,Isaac,Ryan,iryan@aol.com,(917) 555-0143,90143,Sell,"$1,350,000.00",12/28/2025
+C12840,Natalie,Woods,nataliewoods@yahoo.com,(332) 555-0153,90162,Sell,"$10,300",8/8/2019
+C12841,Violet,Wallace,violetwallace@yahoo.com,(212) 555-0187,90138,Sell,"$7,450",9/5/2017
+C12842,Riley,Gomez,rileygomez@aol.com,(718) 555-0156,90159,Buy,"$1,015,000.00",12/29/2015
+C12843,Samuel,Cruz,samuel.cruz@yahoo.com,(929) 555-0172,90128,Buy,"$4,750",12/30/2017
+C12844,William,Smith,williamsmith@proton.me,(347) 555-0112,90130,Sell,"$7,100",11/15/2013
+C12845,Mia,Lewis,mia_lewis@icloud.com,(646) 555-0171,90162,Sell,"$6,950",8/4/2016
+C12846,Anthony,Campbell,anthonyc@gmail.com,(332) 555-0163,90133,Buy,"$9,750",5/11/2024
+C12847,Sadie,Marshall,sadiemarshall@yahoo.com,(646) 555-0170,90165,For Rent,"$1,465,000.00",12/17/2019
+C12848,Gianna,Wagner,gianna_wagner@nycmail.com,(212) 555-0163,90162,For Rent,"$925,000.00",6/4/2013
+C12849,Sophie,Campbell,sophie.campbell@yahoo.com,(332) 555-0177,90142,Buy,"$3,050",9/10/2023
+C12850,Anna,Gordon,annag@hotmail.com,(917) 555-0106,90161,Buy,"$2,065,000.00",1/2/2020
+C12851,Parker,Bryant,parkerbryant@aol.com,(347) 555-0166,90127,Buy,"$7,800",1/3/2020
+C12852,Zoey,Mcdonald,zmcdonald@yahoo.com,(718) 555-0113,90146,Sell,"$4,000",1/4/2019
+C12853,Skylar,Snyder,ssnyder@icloud.com,(718) 555-0127,90124,Buy,"$9,700",2/28/2014
+C12854,Hailey,Hawkins,hailey_hawkins@icloud.com,(718) 555-0184,90132,Buy,"$1,005,000.00",5/14/2017
+C12855,Colton,Weaver,coltonw@outlook.com,(929) 555-0197,90132,Buy,"$560,000.00",5/16/2021
+C12856,Emilia,Stephens,emiliastephens@hotmail.com,(929) 555-0165,90151,Sell,"$4,900",9/14/2019
+C12857,Samuel,Bailey,sbailey@proton.me,(347) 555-0191,90162,Buy,"$3,565,000.00",5/18/2024
+C12858,Olivia,Shaw,oshaw@proton.me,(929) 555-0141,90162,For Rent,"$1,065,000.00",1/5/2019
+C12859,Levi,Garza,levi.garza@proton.me,(929) 555-0168,90154,Buy,"$6,350",9/24/2024
+C12860,Serenity,Morales,smorales@nycmail.com,(212) 555-0148,90162,Sell,"$1,955,000.00",8/6/2018
+C12861,Aurora,Fernandez,aurorafernandez@gmail.com,(917) 555-0118,90154,Rent,"$1,205,000.00",6/12/2018
+C12862,Ellie,Hayes,ellie.hayes@hotmail.com,(212) 555-0178,90138,Sell,"$6,100",8/29/2026
+C12863,Quinn,Washington,quinnw@icloud.com,(646) 555-0165,90132,Buy,"$2,060,000.00",12/24/2019
+C12864,Roman,Hall,rhall@gmail.com,(929) 555-0132,90144,Sell,"$1,615,000.00",3/1/2024
+C12865,Henry,Alvarez,henryalvarez@aol.com,(212) 555-0154,90162,Sell,"$3,405,000.00",5/20/2025
+C12866,Xavier,Ellis,xellis@hotmail.com,(917) 555-0100,90165,Rent,"$6,350",7/26/2019
+C12867,Zoe,Tran,ztran@aol.com,(917) 555-0162,90157,For Rent,"$1,110,000.00",12/15/2018
+C12868,Mila,Guzman,milag@proton.me,(646) 555-0184,90154,Buy,"$7,250",12/16/2019
+C12869,Sophie,Romero,sromero@proton.me,(332) 555-0179,90164,Buy,"$4,250",7/22/2013
+C12870,Eleanor,Marshall,eleanorm@aol.com,(929) 555-0101,90155,Sell,"$2,955,000.00",7/29/2018
+C12871,Roman,Gomez,roman.gomez@proton.me,(917) 555-0103,90136,For Rent,"$9,300",9/23/2012
+C12872,Dominic,Rodriguez,dominicr@proton.me,(347) 555-0110,90142,For Rent,"$5,850",3/16/2017
+C12873,Leilani,Robinson,leilani.robinson@outlook.com,(646) 555-0185,90152,Buy,"$2,745,000.00",1/14/2019
+C12874,Peyton,White,peytonwhite@nycmail.com,(929) 555-0199,90130,For Rent,"$1,215,000.00",4/15/2017
+C12875,Naomi,Payne,naomi_payne@yahoo.com,(332) 555-0132,90133,Sell,"$1,110,000.00",10/6/2013
+C12876,Valentina,Jones,valentinaj@yahoo.com,(929) 555-0151,90124,Sell,"$4,300",10/13/2025
+C12877,Nevaeh,Brooks,nevaeh_brooks@proton.me,(347) 555-0108,90132,Buy,"$7,000",1/16/2022
+C12878,Serenity,Dixon,serenityd@gmail.com,(917) 555-0177,90138,Rent,"$905,000.00",1/22/2020
+C12879,Samantha,Bell,samantha.bell@hotmail.com,(646) 555-0168,90162,Buy,"$1,740,000.00",8/4/2022
+C12880,Cooper,White,cooperwhite@outlook.com,(929) 555-0193,90161,Sell,"$2,840,000.00",10/18/2016
+C12881,John,Walker,jwalker@gmail.com,(212) 555-0105,90123,For Rent,"$6,150",10/20/2016
+C12882,Sadie,Henderson,sadie.henderson@nycmail.com,(929) 555-0194,90136,Sell,"$10,000",11/21/2016
+C12883,Ruby,Myers,rmyers@icloud.com,(646) 555-0114,90133,For Rent,"$6,800",8/17/2020
+C12884,Dylan,Daniels,dylandaniels@gmail.com,(347) 555-0162,90124,Buy,"$3,540,000.00",7/16/2015
+C12885,Zoe,Brown,zbrown@proton.me,(347) 555-0146,90125,Buy,"$6,850",6/20/2016
+C12886,Charles,Black,cblack@nycmail.com,(917) 555-0146,90165,Buy,"$4,750",4/13/2014
+C12887,Leonardo,Shaw,leonardoshaw@proton.me,(917) 555-0199,90149,Sell,"$1,800,000.00",1/30/2016
+C12888,Robert,Porter,rporter@aol.com,(332) 555-0135,90136,Buy,"$4,050",6/12/2015
+C12889,Lincoln,Richardson,lincolnrichardson@icloud.com,(332) 555-0164,90149,Buy,"$9,050",2/6/2026
+C12890,Leah,Dunn,leah.dunn@nycmail.com,(646) 555-0146,90150,Buy,"$1,230,000.00",2/17/2018
+C12891,Easton,Ramirez,easton_ramirez@icloud.com,(347) 555-0172,90137,Sell,"$2,140,000.00",2/16/2020
+C12892,Abigail,Cox,abigailcox@aol.com,(718) 555-0160,90133,Rent,"$790,000.00",6/1/2026
+C12893,Addison,Cole,addison_cole@gmail.com,(347) 555-0132,90146,Buy,"$6,800",6/29/2018
+C12894,Isaac,Munoz,isaac_munoz@icloud.com,(332) 555-0144,90125,Buy,"$4,950",7/8/2014
+C12895,Leah,Davis,leah_davis@aol.com,(646) 555-0129,90127,Buy,"$585,000.00",6/7/2019
+C12896,Caleb,Hernandez,caleb.hernandez@hotmail.com,(929) 555-0115,90136,Rent,"$4,100",8/8/2026
+C12897,Elias,Tucker,eliastucker@nycmail.com,(332) 555-0152,90142,Sell,"$2,550,000.00",7/7/2020
+C12898,Austin,Hawkins,austin.hawkins@icloud.com,(646) 555-0133,90126,For Rent,"$6,300",3/27/2021
+C12899,Daniel,Watson,danielwatson@nycmail.com,(646) 555-0179,90144,Buy,"$6,200",3/31/2019
+C12900,Madison,Morgan,madisonm@hotmail.com,(718) 555-0116,90142,Sell,"$7,100",4/7/2026
+C12901,Penelope,James,penelope.james@gmail.com,(347) 555-0187,90123,Sell,"$8,700",7/5/2011
+C12902,Nova,Crawford,nova_crawford@outlook.com,(332) 555-0186,90128,Buy,"$4,050",6/2/2023
+C12903,Skylar,Perry,skylar_perry@nycmail.com,(646) 555-0161,90140,Sell,"$3,100",1/20/2021
+C12904,Joseph,Anderson,joseph_anderson@proton.me,(917) 555-0161,90133,Sell,"$7,550",6/5/2019
+C12905,Leo,Perez,leoperez@yahoo.com,(929) 555-0195,90138,Sell,"$8,950",3/21/2019
+C12906,Camila,Martinez,camila.martinez@yahoo.com,(347) 555-0144,90127,Buy,"$5,100",6/14/2019
+C12907,Anna,Nichols,anna_nichols@outlook.com,(929) 555-0129,90141,Buy,"$2,350,000.00",7/9/2015
+C12908,Savannah,Vasquez,savannah_vasquez@outlook.com,(332) 555-0143,90154,Sell,"$5,850",1/11/2021
+C12909,Nathan,James,nathanj@gmail.com,(332) 555-0118,90164,Rent,"$10,350",6/21/2018
+C12910,Emery,Gordon,emery_gordon@nycmail.com,(718) 555-0101,90136,Sell,"$4,500",7/27/2016
+C12911,Roman,Stevens,romanstevens@hotmail.com,(929) 555-0104,90162,Sell,"$7,950",7/29/2017
+C12912,Hunter,Carter,hcarter@icloud.com,(332) 555-0151,90155,Buy,"$3,925,000.00",12/19/2020
+C12913,Mason,Watson,mwatson@nycmail.com,(332) 555-0171,90164,Buy,"$4,200",7/30/2018
+C12914,Victoria,Crawford,victoriac@proton.me,(347) 555-0137,90165,Sell,"$8,250",9/11/2016
+C12915,Delilah,Stevens,dstevens@yahoo.com,(347) 555-0173,90145,Sell,"$3,735,000.00",4/16/2018
+C12916,Bella,West,bwest@aol.com,(212) 555-0189,90127,For Rent,"$2,065,000.00",8/25/2011
+C12917,Lydia,Ward,lward@icloud.com,(646) 555-0160,90143,Buy,"$5,200",6/26/2026
+C12918,Elijah,Watson,ewatson@proton.me,(646) 555-0195,90138,Buy,"$6,300",6/27/2019
+C12919,Parker,Herrera,parkerherrera@aol.com,(917) 555-0119,90142,Sell,"$1,280,000.00",2/4/2016
+C12920,Aaron,Herrera,aaron.herrera@yahoo.com,(917) 555-0163,90145,Sell,"$2,405,000.00",8/29/2011
+C12921,Jameson,Reyes,jamesonr@hotmail.com,(347) 555-0135,90155,Buy,"$10,900",3/14/2016
+C12922,Olivia,Daniels,olivia_daniels@icloud.com,(917) 555-0150,90135,Sell,"$1,055,000.00",8/29/2021
+C12923,Ivy,Evans,ivyevans@aol.com,(212) 555-0186,90159,Sell,"$2,475,000.00",6/27/2018
+C12924,Lucy,Hicks,lucyhicks@nycmail.com,(347) 555-0133,90142,Rent,"$4,800",5/17/2019
+C12925,Bella,Porter,bellaporter@hotmail.com,(929) 555-0196,90150,Rent,"$5,650",6/28/2022
+C12926,Delilah,Stewart,dstewart@proton.me,(646) 555-0173,90133,Sell,"$1,375,000.00",9/1/2017
+C12927,Austin,Reed,austinreed@icloud.com,(718) 555-0180,90124,Buy,"$2,555,000.00",5/24/2021
+C12928,Everett,Weaver,everett.weaver@aol.com,(347) 555-0182,90139,Buy,"$1,330,000.00",9/8/2013
+C12929,Brielle,Stevens,brielle_stevens@hotmail.com,(718) 555-0139,90162,Rent,"$2,775,000.00",8/17/2020
+C12930,Jayden,Turner,jaydenturner@icloud.com,(929) 555-0145,90136,Buy,"$1,750,000.00",6/27/2018
+C12931,Allison,Dunn,adunn@aol.com,(212) 555-0166,90162,Buy,"$8,850",2/17/2018
+C12932,Aurora,Warren,aurorawarren@proton.me,(332) 555-0100,90142,Buy,"$6,050",5/17/2019
+C12933,Leah,Mendoza,leahm@proton.me,(332) 555-0178,90141,Buy,"$9,000",7/8/2014
+C12934,Axel,Silva,asilva@hotmail.com,(646) 555-0101,90128,Buy,"$6,000",11/21/2016
+C12935,Allison,Ramirez,allison_ramirez@icloud.com,(917) 555-0159,90162,Buy,"$4,750",9/8/2013
+C12936,Sophia,Perry,sophia.perry@proton.me,(212) 555-0195,90126,Buy,"$7,650",12/16/2019
+C12937,Bella,James,bellaj@yahoo.com,(917) 555-0198,90131,Sell,"$6,750",7/26/2019
+C12938,Caleb,Lewis,caleb.lewis@icloud.com,(212) 555-0107,90165,Buy,"$3,550",7/22/2013
+C12939,Luca,Ross,lross@outlook.com,(646) 555-0162,90143,Buy,"$2,820,000.00",3/1/2024
+C12940,David,Taylor,davidtaylor@proton.me,(332) 555-0156,90143,Buy,"$2,805,000.00",12/19/2020
+C12941,Gabriella,Walker,gabriellawalker@gmail.com,(212) 555-0162,90129,Buy,"$1,550,000.00",9/23/2012
+C12942,Scarlett,Snyder,scarlett_snyder@hotmail.com,(718) 555-0135,90154,Sell,"$5,750",4/15/2017
+C12943,Cora,Jones,coraj@outlook.com,(718) 555-0100,90164,Sell,"$3,950",10/6/2013
+C12944,William,Munoz,williamm@nycmail.com,(332) 555-0170,90165,Sell,"$3,240,000.00",1/14/2019
+C12945,Aaliyah,Thompson,aaliyahthompson@hotmail.com,(347) 555-0180,90162,Sell,"$6,750",4/13/2014
+C12946,Jade,Soto,jadesoto@nycmail.com,(929) 555-0120,90161,Rent,"$2,720,000.00",7/29/2018
+C12947,Kai,Ferguson,kaif@aol.com,(332) 555-0147,90153,Buy,"$3,350,000.00",10/13/2025
+C12948,William,Rose,william_rose@nycmail.com,(332) 555-0138,90152,Buy,"$1,470,000.00",10/18/2016
+C12949,Luna,Jenkins,luna.jenkins@nycmail.com,(332) 555-0112,90132,Sell,"$4,250",10/20/2016
+C12950,Santiago,Hughes,santiagoh@hotmail.com,(917) 555-0155,90152,For Rent,"$8,150",8/4/2022
+C12951,Theodore,Sanders,theodore_sanders@yahoo.com,(646) 555-0119,90141,Sell,"$1,260,000.00",7/16/2015
+C12952,Alice,Edwards,alice.edwards@nycmail.com,(929) 555-0116,90162,Sell,"$2,670,000.00",6/20/2016
+C12953,Nora,Barnes,norabarnes@aol.com,(646) 555-0109,90158,For Rent,"$5,750",1/16/2022
+C12954,Henry,Myers,hmyers@nycmail.com,(212) 555-0114,90135,Buy,"$9,600",1/22/2020
+C12955,Everly,Roberts,everly_roberts@nycmail.com,(929) 555-0103,90136,Sell,"$4,150",1/30/2016
+C12956,Aaron,Hall,ahall@outlook.com,(332) 555-0133,90163,Sell,"$2,220,000.00",6/12/2015
+C12957,Brooklyn,Turner,brooklynt@aol.com,(718) 555-0174,90161,Sell,"$11,250",2/6/2026
+C12958,Lily,Bailey,lilyb@gmail.com,(212) 555-0159,90162,Buy,"$3,300",7/7/2020
+C12959,Jeremiah,Hawkins,jeremiah.hawkins@yahoo.com,(332) 555-0176,90142,Buy,"$4,550",5/24/2021
+C12960,Brooklyn,Lee,brooklynl@yahoo.com,(718) 555-0171,90166,Sell,"$5,800",6/28/2022
+C12961,Caleb,Hamilton,caleb.hamilton@gmail.com,(646) 555-0102,90161,For Rent,"$6,000",12/24/2019
+C12962,Aaron,Campbell,acampbell@proton.me,(718) 555-0130,90133,Buy,"$4,700",8/29/2026
+C12963,Lillian,Scott,lillians@outlook.com,(347) 555-0169,90124,Sell,"$4,750",6/7/2019
+C12964,Jonathan,Ramirez,jonathanramirez@outlook.com,(347) 555-0177,90165,Sell,"$7,250",3/21/2019
+C12965,Hudson,Medina,hudson_medina@proton.me,(718) 555-0128,90138,Buy,"$5,150",2/16/2020
+C12966,Daniel,Munoz,danielmunoz@icloud.com,(212) 555-0177,90124,Buy,"$9,650",3/27/2021
+C12967,Connor,Thompson,connor_thompson@proton.me,(929) 555-0191,90132,Rent,"$9,850",3/31/2019
+C12968,Elijah,Peterson,elijahpeterson@yahoo.com,(929) 555-0146,90162,Buy,"$7,250",7/5/2011
+C12969,Austin,Webb,austin.webb@nycmail.com,(332) 555-0121,90129,Buy,"$3,920,000.00",6/1/2026
+C12970,Evelyn,Wilson,ewilson@outlook.com,(347) 555-0163,90138,Buy,"$3,900",4/7/2026
+C12971,Adrian,Murray,adrianmurray@icloud.com,(212) 555-0118,90144,Buy,"$5,650",6/2/2023
+C12972,Violet,Patel,violet.patel@hotmail.com,(929) 555-0136,90152,Sell,"$3,500",3/16/2017
+C12973,Michael,Long,michaell@outlook.com,(332) 555-0154,90162,Buy,"$2,655,000.00",6/5/2019
+C12974,Isabella,Hill,isabellah@yahoo.com,(347) 555-0193,90123,Buy,"$3,800",7/9/2015
+C12975,James,King,jamesk@yahoo.com,(347) 555-0140,90138,Buy,"$7,100",1/11/2021
+C12976,Zoe,Garcia,zgarcia@proton.me,(929) 555-0180,90139,For Rent,"$2,210,000.00",6/14/2019
+C12977,Riley,Rogers,riley_rogers@aol.com,(646) 555-0190,90151,Buy,"$3,245,000.00",7/27/2016
+C12978,Elijah,Murray,emurray@icloud.com,(332) 555-0181,90153,Buy,"$2,900",7/29/2017
+C12979,Penelope,Daniels,penelopedaniels@gmail.com,(718) 555-0119,90126,Rent,"$7,150",12/15/2018
+C12980,Lincoln,King,lincoln_king@proton.me,(332) 555-0166,90127,Sell,"$8,250",7/30/2018
+C12981,Scarlett,Reed,sreed@proton.me,(332) 555-0196,90128,Rent,"$2,800",1/20/2021
+C12982,Sadie,Scott,sscott@proton.me,(718) 555-0138,90138,Buy,"$1,355,000.00",9/11/2016
+C12983,Avery,Long,averylong@hotmail.com,(718) 555-0193,90162,Buy,"$5,100",8/25/2011
+C12984,Kai,Gordon,kaig@hotmail.com,(212) 555-0158,90126,Rent,"$1,085,000.00",6/21/2018
+C12985,Aurora,James,aurora_james@yahoo.com,(917) 555-0134,90154,Buy,"$9,750",6/26/2026
+C12986,Roman,Kim,romankim@hotmail.com,(917) 555-0142,90161,Buy,"$4,050",4/16/2018
+C12987,Stella,Gardner,stellagardner@yahoo.com,(718) 555-0112,90128,Buy,"$2,680,000.00",2/4/2016
+C12988,Nolan,Boyd,nolan_boyd@hotmail.com,(212) 555-0108,90156,Buy,"$2,515,000.00",8/29/2011
+C12989,David,Dunn,david_dunn@yahoo.com,(646) 555-0136,90151,Rent,"$5,600",8/29/2021
+C12990,Silas,Butler,sbutler@outlook.com,(929) 555-0113,90160,For Rent,"$5,250",6/29/2018
+C12991,Silas,Dunn,sdunn@yahoo.com,(929) 555-0119,90129,Buy,"$1,980,000.00",3/14/2016
+C12992,Avery,Coleman,avery_coleman@hotmail.com,(332) 555-0103,90156,Buy,"$6,300",6/27/2019
+C12993,Chloe,Medina,chloemedina@nycmail.com,(718) 555-0155,90155,For Rent,"$1,635,000.00",9/1/2017
+C12994,Natalie,Schmidt,natalies@gmail.com,(332) 555-0161,90127,Sell,"$3,450",5/20/2025
+,,,,,,,,7/21/2026

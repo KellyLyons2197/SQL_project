@@ -1,0 +1,51 @@
+employee_id,office_id,role_id,role_name,first_name,last_name,email,phone,hire_date,termination_date,employment_type,annual_base_pay,office_name,street,city,state_code,zip_code,office_phone,opened_date
+712345,221234,211,realtor,John,Doe,john.joe@dreamhomesnyc.com,2125552424,4/29/2020,,Part-time,"$31,000",Astoria,30-89 31st St,Astoria,New York,11102,2125555555,4/1/2011
+712346,221234,222,manager,Jane,Warren,jane.warren@dreamhomesnyc.com,2122225544,4/30/2011,9/6/2019,Full-time,"$70,000",Astoria,30-89 31st St,Astoria,New York,11102,2125555555,4/1/2011
+712347,221234,211,realtor,Dave,Braverman,dave.braverman@dreamhomesnyc.com,2128986666,5/1/2019,,Part-time,"$31,500",Astoria,30-89 31st St,Astoria,New York,11102,2125555555,4/1/2011
+712348,221234,211,realtor,Fred,O'Leary,fred.o'leary@dreamhomesnyc.com,2123344997,5/2/2018,,Full-time,"$62,771",Astoria,30-89 31st St,Astoria,New York,11102,2125555555,4/1/2011
+712349,221234,211,realtor,Sara,Bareilles,sara.bareilles@dreamhomesnyc.com,2123344998,5/3/2015,,Full-time,"$64,829",Astoria,30-89 31st St,Astoria,New York,11102,2125555555,4/1/2011
+712350,221234,211,realtor,Sarah,McLachlin,sarah.mclachlin@dreamhomesnyc.com,2123344999,5/4/2020,2/2/2022,Part-time,"$30,500",Astoria,30-89 31st St,Astoria,New York,11102,2125555555,4/1/2011
+712351,221234,211,realtor,Paige,Davis,paige.davis@dreamhomesnyc.com,2123345000,5/5/2011,,Full-time,"$63,000",Astoria,30-89 31st St,Astoria,New York,11102,2125555555,4/1/2011
+712352,221234,211,realtor,Kevin,Bacon,kevin.bacon@dreamhomesnyc.com,2123345001,5/6/2019,11/12/2020,Full-time,"$62,314",Astoria,30-89 31st St,Astoria,New York,11102,2125555555,4/1/2011
+712353,221234,211,realtor,Patrick,Chen,patrick.chen@dreamhomesnyc.com,2123345002,5/7/2018,,Full-time,"$62,543",Astoria,30-89 31st St,Astoria,New York,11102,2125555555,4/1/2011
+712354,221234,211,realtor,Kelly,Lyons,kelly.lyons@dreamhomesnyc.com,2123345003,5/8/2017,,Full-time,"$63,457",Astoria,30-89 31st St,Astoria,New York,11102,2125555555,4/1/2011
+712355,221235,211,realtor,Elizabeth,Turner,elizabeth.turner@dreamhomesnyc.com,2123345004,5/9/2015,,Full-time,"$64,600",SoHo,411 Lafayette St,New York,New York,10003,2126666666,5/10/2011
+712356,221235,211,realtor,Andrew,Vitalo,andrew.vitalo@dreamhomesnyc.com,2123345005,5/10/2020,,Part-time,"$30,000",SoHo,411 Lafayette St,New York,New York,10003,2126666666,5/10/2011
+712357,221235,222,manager,Josephine,Chun,josephine.chun@dreamhomesnyc.com,2123345006,5/11/2011,10/11/2020,Full-time,"$68,000",SoHo,411 Lafayette St,New York,New York,10003,2126666666,5/10/2011
+712358,221235,211,realtor,Jacob,Mouradian,jacob.mouradian@dreamhomesnyc.com,2123345007,5/12/2017,,Full-time,"$63,229",SoHo,411 Lafayette St,New York,New York,10003,2126666666,5/10/2011
+712359,221235,211,realtor,Adam,Ball,adam.ball@dreamhomesnyc.com,2123345008,5/13/2019,,Full-time,"$62,086",SoHo,411 Lafayette St,New York,New York,10003,2126666666,5/10/2011
+712360,221235,211,realtor,Mattea,McPherson,mattea.mcpherson@dreamhomesnyc.com,2123345009,5/14/2020,,Part-time,"$29,500",SoHo,411 Lafayette St,New York,New York,10003,2126666666,5/10/2011
+712361,221235,222,manager,Ashley,Weintraub,ashley.weintraub@dreamhomesnyc.com,2123345010,5/15/2011,4/15/2020,Full-time,"$70,000",SoHo,411 Lafayette St,New York,New York,10003,2126666666,5/10/2011
+712362,221235,222,manager,Tiffany,Camusci,tiffany.camusci@dreamhomesnyc.com,2123345011,1/16/2012,12/1/2020,Full-time,"$68,000",SoHo,411 Lafayette St,New York,New York,10003,2126666666,5/10/2011
+712363,221235,211,realtor,Danielle,Dufresne,danielle.dufresne@dreamhomesnyc.com,2123345012,5/17/2019,,Full-time,"$61,857",SoHo,411 Lafayette St,New York,New York,10003,2126666666,5/10/2011
+712364,221235,211,realtor,Stephen,Lang,stephen.lang@dreamhomesnyc.com,2123345013,5/18/2021,,Full-time,"$60,257",SoHo,411 Lafayette St,New York,New York,10003,2126666666,5/10/2011
+712365,221236,222,manager,Steven,Manzi,steven.manzi@dreamhomesnyc.com,2123345014,10/19/2013,,Full-time,"$65,971",Washington Heights,735 w 172nd St,New York,New York,10032,2127777777,10/1/2013
+712366,221236,211,realtor,George,McFleigh,george.mcfleigh@dreamhomesnyc.com,2123345015,5/20/2015,,Full-time,"$64,371",Washington Heights,735 w 172nd St,New York,New York,10032,2127777777,10/1/2013
+712367,221236,211,realtor,Lorraine,Bates,lorraine.bates@dreamhomesnyc.com,2123345016,5/21/2014,,Full-time,"$65,286",Washington Heights,735 w 172nd St,New York,New York,10032,2127777777,10/1/2013
+712368,221236,211,realtor,Marty,McFly,marty.mcfly@dreamhomesnyc.com,2123345017,10/22/2019,12/12/2019,Full-time,"$61,171",Washington Heights,735 w 172nd St,New York,New York,10032,2127777777,10/1/2013
+712369,221236,211,realtor,Lola,Smith,lola.smith@dreamhomesnyc.com,2123345018,10/23/2020,,Full-time,"$60,486",Washington Heights,735 w 172nd St,New York,New York,10032,2127777777,10/1/2013
+712370,221236,222,manager,Matilda,Honey,matilda.honey@dreamhomesnyc.com,2123345019,10/24/2013,,Full-time,"$65,743",Washington Heights,735 w 172nd St,New York,New York,10032,2127777777,10/1/2013
+712371,221236,211,realtor,Arianna,Grande,arianna.grande@dreamhomesnyc.com,2123345020,10/25/2013,5/10/2015,Full-time,"$65,514",Washington Heights,735 w 172nd St,New York,New York,10032,2127777777,10/1/2013
+712372,221236,211,realtor,Taylor,Swift,taylor.swift@dreamhomesnyc.com,2123345021,5/26/2018,8/17/2019,Part-time,"$32,500",Washington Heights,735 w 172nd St,New York,New York,10032,2127777777,10/1/2013
+712373,221236,211,realtor,Cameron,Whitcomb,cameron.whitcomb@dreamhomesnyc.com,2123345022,5/27/2017,,Full-time,"$63,000",Washington Heights,735 w 172nd St,New York,New York,10032,2127777777,10/1/2013
+712374,221236,211,realtor,Prateeksha,Grey,prateeksha.grey@dreamhomesnyc.com,2123345023,5/28/2014,,Full-time,"$65,057",Washington Heights,735 w 172nd St,New York,New York,10032,2127777777,10/1/2013
+712375,221237,222,manager,Timothy,O'Mally,timothy.o'mally@dreamhomesnyc.com,2123345024,5/29/2013,,Full-time,"$66,200",Carroll Gardens,262 Smith St,Brooklyn,New York,11231,2128888888,6/1/2011
+712376,221237,211,realtor,Edward,Scissorhands,edward.scissorhands@dreamhomesnyc.com,2123345025,5/30/2015,,Part-time,"$36,000",Carroll Gardens,262 Smith St,Brooklyn,New York,11231,2128888888,6/1/2011
+712377,221237,211,realtor,Christopher,Wormwood,christopher.wormwood@dreamhomesnyc.com,2123345026,5/31/2016,,Full-time,"$63,914",Carroll Gardens,262 Smith St,Brooklyn,New York,11231,2128888888,6/1/2011
+712378,221237,211,realtor,Michael,Lu,michael.lu@dreamhomesnyc.com,2123345027,6/1/2020,,Full-time,"$60,943",Carroll Gardens,262 Smith St,Brooklyn,New York,11231,2128888888,6/1/2011
+712379,221237,211,realtor,Celia,Schley,celia.schley@dreamhomesnyc.com,2123345028,6/2/2018,1/15/2023,Part-time,"$32,000",Carroll Gardens,262 Smith St,Brooklyn,New York,11231,2128888888,6/1/2011
+712380,221237,211,realtor,Christina,Peters,christina.peters@dreamhomesnyc.com,2123345029,6/3/2019,,Full-time,"$61,629",Carroll Gardens,262 Smith St,Brooklyn,New York,11231,2128888888,6/1/2011
+712381,221237,211,realtor,Irene,Saliga,irene.saliga@dreamhomesnyc.com,2123345030,6/4/2017,7/2/2019,Part-time,"$33,500",Carroll Gardens,262 Smith St,Brooklyn,New York,11231,2128888888,6/1/2011
+712382,221237,211,realtor,Joe,Brown,joe.brown@dreamhomesnyc.com,2123345031,6/5/2011,,Full-time,"$63,000",Carroll Gardens,262 Smith St,Brooklyn,New York,11231,2128888888,6/1/2011
+712383,221237,211,realtor,Robert,Greene,robert.greene@dreamhomesnyc.com,2123345032,6/6/2011,,Part-time,"$37,000",Carroll Gardens,262 Smith St,Brooklyn,New York,11231,2128888888,6/1/2011
+712384,221237,211,realtor,Emily,Roberts,emily.roberts@dreamhomesnyc.com,2123345033,6/7/2011,,Part-time,"$35,000",Carroll Gardens,262 Smith St,Brooklyn,New York,11231,2128888888,6/1/2011
+712385,221238,211,realtor,Jamie,Bennett,jamie.bennett@dreamhomesnyc.com,2123345034,6/8/2015,7/24/2017,Part-time,"$35,000",Riverdale,3265 Johnson Ave,Bronx,New York,10463,2129999999,2/1/2015
+712386,221238,211,realtor,Jack,Lin,jack.lin@dreamhomesnyc.com,2123345035,6/9/2015,,Part-time,"$34,500",Riverdale,3265 Johnson Ave,Bronx,New York,10463,2129999999,2/1/2015
+712387,221238,211,realtor,Joel,Covington,joel.covington@dreamhomesnyc.com,2123345036,6/10/2019,,Full-time,"$61,400",Riverdale,3265 Johnson Ave,Bronx,New York,10463,2129999999,2/1/2015
+712388,221238,211,realtor,Deana,White,deana.white@dreamhomesnyc.com,2123345037,6/11/2020,4/12/2023,Full-time,"$60,714",Riverdale,3265 Johnson Ave,Bronx,New York,10463,2129999999,2/1/2015
+712389,221238,211,realtor,Susan,Patterson,susan.patterson@dreamhomesnyc.com,2123345038,6/12/2021,6/11/2023,Full-time,"$60,029",Riverdale,3265 Johnson Ave,Bronx,New York,10463,2129999999,2/1/2015
+712390,221238,222,manager,Karen,Aaron,karen.aaron@dreamhomesnyc.com,2123345039,10/13/2021,,Full-time,"$68,000",Riverdale,3265 Johnson Ave,Bronx,New York,10463,2129999999,2/1/2015
+712391,221238,211,realtor,Emma,Langley,emma.langley@dreamhomesnyc.com,2123345040,9/14/2016,,Part-time,"$34,000",Riverdale,3265 Johnson Ave,Bronx,New York,10463,2129999999,2/1/2015
+712392,221238,211,realtor,Greg,Kinnear,greg.kinnear@dreamhomesnyc.com,2123345041,1/15/2017,,Part-time,"$33,000",Riverdale,3265 Johnson Ave,Bronx,New York,10463,2129999999,2/1/2015
+712393,221238,211,realtor,Craig,Ferguson,craig.ferguson@dreamhomesnyc.com,2123345042,6/16/2015,,Full-time,"$64,143",Riverdale,3265 Johnson Ave,Bronx,New York,10463,2129999999,2/1/2015
+712394,221238,211,realtor,Liam,Hemsworth,liam.hemsworth@dreamhomesnyc.com,2123345043,6/17/2016,5/1/2018,Full-time,"$63,686",Riverdale,3265 Johnson Ave,Bronx,New York,10463,2129999999,2/1/2015
