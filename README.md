@@ -42,12 +42,12 @@ Tables must be loaded in dependency order, so parent rows MUST exist before the 
 
 | Section | Tables |
 |---|---|
-| 2. Corporate | `offices`, `employees`, `agents`, `agent_licenses`, `office_expenses` |
-| 3. Homes and neighborhoods | `neighborhoods`, `properties` |
-| 4. Clients | `clients`, `client_neighborhood_interests` |
-| 5. Listings | `listings`, `listing_price_history` |
-| 6. Showings and open houses | `appointments`, `open_houses`, `open_house_attendees` |
-| 7. Offers and transactions | `offers`, `transactions` |
+| Corporate | `offices`, `employees`, `agents`, `agent_licenses`, `office_expenses` |
+| Homes and neighborhoods | `neighborhoods`, `properties` |
+| Clients | `clients`, `client_neighborhood_interests` |
+| Listings | `listings`, `listing_price_history` |
+| Showings and open houses | `appointments`, `open_houses`, `open_house_attendees` |
+| Offers and transactions | `offers`, `transactions` |
 
 Before each load, rows missing required columns  (NOT NULL columns) are dropped, and duplicates on the table's key are removed. 
 
