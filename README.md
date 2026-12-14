@@ -54,4 +54,4 @@ Before each load, rows missing required columns  (NOT NULL columns) are dropped,
 ## Requirements
 - Python 3 with `pandas`, `sqlalchemy` and `psycopg2-binary` (the notebook installs `psycopg2-binary`)
 - A running PostgreSQL server with a database named `dream_houses`
-- The schema (tables and constraints) must already exist. This notebook only inserts data and does not create tables. Look at FINAL_SQL_schema.sql to create tables.
+- The schema (tables and constraints) must already exist. This notebook only inserts data and does not create tables. Look at **FINAL_SQL_schema.sql** to create tables.
