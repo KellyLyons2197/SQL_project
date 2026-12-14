@@ -1,0 +1,57 @@
+# SQL Project: Dream Homes NYC Data Loading (from Checkpoint 4)- Group 1 
+This notebook (Checkpoint_4_SQL.ipynb) is the ETL step of our Dream Homes project. It reads five dummy-data csv files, cleans and reshapes them with pandas, and loads them into a PostgreSQL database with SQLAlchemy.
+
+## Pipeline overview
+1. **Generate Data**: Five csv files of dummy real-estate data, created manually with AI help for address/zip code matches, with deliberate formats, missing values, etc)
+2. **Clean and Transform**: Standardize formats, fix edge cases and split the wide CSVs into normalized tables
+3. **Load** Write each table to PostgreSQL
+
+Target scale: 5-6 offices, no more than 50 agents and about 20 transactions per agent
+
+## Input files:
+| File | Contents |
+|---|---|
+| `dummy_listings - Sheet1.csv` | Listings, properties, neighborhoods, agent licenses, appointments and open houses |
+| `dummy_clients - Sheet1.csv` | Clients and their neighborhood interests |
+| `dummy_employees - Sheet1.csv` | Employees and office details |
+| `dummy_transactions - Sheet1.csv` | Offers and closed transactions |
+| `dummy_expenses - Sheet1.csv` | Monthly office expenses |
+
+Zip codes and phone numbers are read as strings so leading zeros are kept. 
+
+## Data Cleaning
+Two helper functions handle the most common problems:
+ 
+- `clean_money(series)` strips `$` and `,` and converts the values to numbers (anything it can't parse becomes `NaN`).
+- `clean_id(series, prefix)` strips a letter prefix (e.g. `C102` → `102`, `E7` → `7`) and converts the result to a nullable integer.
+
+Other fixes: 
+- **Employees:** `state_code` value `New York` becomes `NY`; base pay is converted to a number.
+- **Expenses:** IDs and amounts are converted to numbers; `expense_month` (`YYYY-MM`) becomes a date on the first of the month.
+- **Clients:** IDs and budgets are converted to numbers; interest type `For Rent` becomes `Rent`.
+- **Listings:** client and owner IDs, HOA fees, property tax and asking price are converted to numbers; `commission_percent` becomes a decimal. 
+- **Transactions:** client IDs and all money columns are converted to numbers.
+
+## Constraint-driven edge cases
+- **`chk_listing_closed`:** Active or Pending listings must have no `off_market_date`, so any date on those is cleared. Closed listings with no `off_market_date` get their `list_date` instead. This passes the constraint and also flags the rows as originally missing a date.
+- **Client interests:** only rows with interest type `Buy` or `Rent` are loaded, to satisfy the check constraint.
+- **Offers:** an `appointment_id` that doesn't match a loaded appointment is set to `NULL`, so the foreign key holds.
+
+## Load order
+Tables must be loaded in dependency order, so parent rows MUST exist before the child row references them. 
+
+| Section | Tables |
+|---|---|
+| 2. Corporate | `offices`, `employees`, `agents`, `agent_licenses`, `office_expenses` |
+| 3. Homes and neighborhoods | `neighborhoods`, `properties` |
+| 4. Clients | `clients`, `client_neighborhood_interests` |
+| 5. Listings | `listings`, `listing_price_history` |
+| 6. Showings and open houses | `appointments`, `open_houses`, `open_house_attendees` |
+| 7. Offers and transactions | `offers`, `transactions` |
+
+Before each load, rows missing required columns  (NOT NULL columns) are dropped, and duplicates on the table's key are removed. 
+
+## Requirements
+- Python 3 with `pandas`, `sqlalchemy` and `psycopg2-binary` (the notebook installs `psycopg2-binary`)
+- A running PostgreSQL server with a database named `SQL_Project`
+- The schema (tables and constraints) must already exist. This notebook only inserts data and does not create tables.
