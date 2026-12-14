@@ -1,5 +1,5 @@
 # SQL Project: Dream Homes NYC Data Loading (from Checkpoint 4)- Group 1 
-This notebook (Checkpoint_4_SQL.ipynb) is the ETL step of our Dream Homes project. It reads five dummy-data csv files, cleans and reshapes them with pandas, and loads them into a PostgreSQL database with SQLAlchemy.
+This notebook (FINAL_SQL_ETL.ipynb) is the ETL step of our Dream Homes project. It reads five dummy-data csv files, cleans and reshapes them with pandas, and loads them into a PostgreSQL database with SQLAlchemy.
 
 ## Pipeline overview
 1. **Generate Data**: Five csv files of dummy real-estate data, created manually with AI help for address/zip code matches, with deliberate formats, missing values, etc)
@@ -53,5 +53,5 @@ Before each load, rows missing required columns  (NOT NULL columns) are dropped,
 
 ## Requirements
 - Python 3 with `pandas`, `sqlalchemy` and `psycopg2-binary` (the notebook installs `psycopg2-binary`)
-- A running PostgreSQL server with a database named `SQL_Project`
-- The schema (tables and constraints) must already exist. This notebook only inserts data and does not create tables.
+- A running PostgreSQL server with a database named `dream_houses`
+- The schema (tables and constraints) must already exist. This notebook only inserts data and does not create tables. Look at FINAL_SQL_schema.sql to create tables.
